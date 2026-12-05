@@ -1,27 +1,3 @@
-# End-to-End E-Commerce Analytics & Automation Platform
-
-\<h1 align="center">
-&#x20; \<br>
-&#x20; \<a href="[https://github.com/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project](https://github.com/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project)">
-&#x20;   \<img src="staging/StarSchema.png" alt="E-Commerce Role-Playing Star Schema Architecture" width="850">
-&#x20; \</a>
-&#x20; \<br>
-&#x20; \<b>End-to-End E-Commerce Analytics & Automation Platform\</b>
-&#x20; \<br>
-\</h1>
-
-\<h4 align="center">
-&#x20; Enterprise Data Engineering Pipeline built with Apache Hop, PostgreSQL, SQL Star Schema Architecture, and Power BI.
-\</h4>
-
-\<p align="center">   \<a href="[https://github.com/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project/stargazers](https://github.com/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project/stargazers)">     \<img src="[https://img.shields.io/github/stars/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project?style=for-the-badge&color=f59e0b](https://img.shields.io/github/stars/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project?style=for-the-badge\&color=f59e0b)" alt="Stars">   \</a>   \<a href="[https://github.com/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project/network/members](https://github.com/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project/network/members)">     \<img src="[https://img.shields.io/github/forks/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project?style=for-the-badge&color=0284c7](https://img.shields.io/github/forks/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project?style=for-the-badge\&color=0284c7)" alt="Forks">   \</a>   \<a href="[https://github.com/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project/blob/main/LICENSE](https://github.com/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project/blob/main/LICENSE)">     \<img src="[https://img.shields.io/github/license/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project?style=for-the-badge&color=10b981](https://img.shields.io/github/license/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project?style=for-the-badge\&color=10b981)" alt="License">   \</a> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/PostgreSQL-16%2B-336791?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-16%2B-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)" alt="PostgreSQL">   \<img src="[https://img.shields.io/badge/Apache_Hop-v2.19.0-009688?style=for-the-badge&logo=apache&logoColor=white](https://img.shields.io/badge/Apache_Hop-v2.19.0-009688?style=for-the-badge\&logo=apache\&logoColor=white)" alt="Apache Hop">   \<img src="[https://img.shields.io/badge/Power_BI-Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-Desktop-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" alt="Power BI">   \<img src="[https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Architecture-Role--Playing_Star_Schema-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Architecture-Role--Playing_Star_Schema-8A2BE2?style=for-the-badge)" alt="Role-Playing Architecture"> \</p>
-
-\<p align="center">   \<a href="#-project-overview">Overview\</a> •   \<a href="#-architecture--star-schema-design">Architecture\</a> •   \<a href="#-data-pipeline-phases">Pipeline Phases\</a> •   \<a href="#-tech-stack">Tech Stack\</a> •   \<a href="#-repository-structure">Repository Structure\</a> •   \<a href="#-quick-start--installation">Quick Start\</a> \</p>
-
----
-
 ## 📌 Project Overview
 
 This repository contains an **End-to-End E-Commerce Data Engineering & Analytics Platform** developed as part of the **Digital Egypt Pioneers Initiative (DEPI)**.
