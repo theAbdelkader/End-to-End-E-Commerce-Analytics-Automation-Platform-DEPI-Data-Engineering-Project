@@ -14,6 +14,17 @@ An end-to-end Data Engineering and Analytics solution built with **Apache Hop, P
 </div>
 
 ---
+</div>
+
+---
+
+## 🌐 Live Demo
+
+🚀 **Explore the live project website:**
+
+**[Click here to view the project](https://theabdelkader.github.io/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project/The_Parcel_Journey_3D.html)**
+
+---
 
 ## 📌 Table of Contents
 
