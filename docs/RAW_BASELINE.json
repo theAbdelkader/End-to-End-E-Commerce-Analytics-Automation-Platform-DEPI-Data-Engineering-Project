@@ -1,0 +1,30 @@
+{
+  "olist_customers_dataset.csv": {
+    "rows": 99441
+  },
+  "olist_order_reviews_dataset.csv": {
+    "rows": 99224
+  },
+  "olist_sellers_dataset.csv": {
+    "rows": 3095
+  },
+  "olist_order_items_dataset.csv": {
+    "rows": 112650,
+    "price_total": "13591643.70"
+  },
+  "olist_order_payments_dataset.csv": {
+    "rows": 103886
+  },
+  "olist_products_dataset.csv": {
+    "rows": 32951
+  },
+  "product_category_name_translation.csv": {
+    "rows": 71
+  },
+  "olist_orders_dataset.csv": {
+    "rows": 99441
+  },
+  "olist_geolocation_dataset.csv": {
+    "rows": 1000163
+  }
+}
