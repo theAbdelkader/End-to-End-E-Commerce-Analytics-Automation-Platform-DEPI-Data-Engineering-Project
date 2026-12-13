@@ -1,4 +1,4 @@
-﻿# 🚀 End-to-End E-Commerce Analytics & Automation Platform
+# 🚀 End-to-End E-Commerce Analytics & Automation Platform
 
 Transforming raw e-commerce data into reliable, analytics-ready business intelligence.
 
@@ -12,6 +12,13 @@ An end-to-end data engineering and business intelligence platform developed as p
 
 ## 🏗️ Architecture
 
+![System Architecture](diagrams/System_Architecture.png)
+
+The platform uses direct raw-to-cleaned processing without a persistent raw staging schema. Apache Hop orchestrates transformations and data loading; SQL supports schema definition, analytical queries, indexes, validation and operational logging.
+
+<details>
+<summary>View logical architecture</summary>
+
 ```mermaid
 flowchart LR
     A[Raw CSV Files] --> B[Apache Hop Cleaning]
@@ -23,9 +30,13 @@ flowchart LR
     F -. Reporting Layer .-> G
 ```
 
-The platform uses direct raw-to-cleaned processing without a persistent raw staging schema. Apache Hop orchestrates transformations and data loading; SQL supports schema definition, analytical queries, indexes, validation and operational logging.
+</details>
 
 ## ⚙️ ETL Workflow
+
+### Master ETL Workflow
+
+![Master ETL Workflow](diagrams/Master_ETL_Workflow.png)
 
 | Phase | Responsibility | Technology |
 |---|---|---|
@@ -38,9 +49,22 @@ The platform uses direct raw-to-cleaned processing without a persistent raw stag
 
 The master workflow coordinates a full reload. Data population is performed through Hop pipelines rather than standalone SQL insertion scripts.
 
+### Data Cleaning & Warehouse Loading
+
+![Data Cleaning and Warehouse Loading](diagrams/Data_Cleaning_Warehouse_Loading.png)
+
+The ETL implementation contains eight cleaning pipelines and six warehouse loading pipelines.
+
 ## ⭐ Data Warehouse Design
 
+![Star Schema](diagrams/Star_Schema.png)
+
 The dimensional model uses an order-item grain: one fact record per unique combination of `order_id` and `order_item_id`.
+
+Geography is modeled as a role-playing dimension for customer and seller locations.
+
+<details>
+<summary>View logical warehouse relationships</summary>
 
 ```mermaid
 erDiagram
@@ -52,7 +76,7 @@ erDiagram
     DIM_GEOLOCATION ||--o{ FACT_ORDER_ITEMS : seller_geography
 ```
 
-Geography is modeled as a role-playing dimension for customer and seller locations. The diagram represents the logical warehouse model.
+</details>
 
 | Warehouse table | Observed row count |
 |---|---:|
@@ -141,8 +165,15 @@ The intended loyalty visualization replaces individual customer identifiers with
 │   └── 05_validation/
 ├── metadata/
 ├── Dashboard/
+│   └── Dashboard_Loyalty.pbix
+├── diagrams/
+│   ├── System_Architecture.png
+│   ├── Star_Schema.png
+│   ├── Master_ETL_Workflow.png
+│   └── Data_Cleaning_Warehouse_Loading.png
 ├── docs/
 ├── project-config.json
+├── The_Parcel_Journey_3D.html
 └── README.md
 ```
 
@@ -168,7 +199,7 @@ Register the repository root as a Hop project using `project-config.json`. Test 
 | Username | `postgres` |
 | Password | Your local PostgreSQL password |
 
-Keep credentials out of version control.
+Keep credentials out of version control. If the connection uses `${DB_PASSWORD}`, configure that variable locally before starting Hop.
 
 ### 4. Execute the master workflow
 
@@ -182,7 +213,7 @@ Run `sql/05_validation/01_validation.sql` and `sql/05_validation/RUN_ALL_TESTS.s
 
 ### 6. Connect Power BI
 
-Open `Dashboard/Dashboard_Loyalty.pbix` (or the revised loyalty report if included), update the PostgreSQL source to `ecommerce_analytics`, replace any legacy `cleaned.stg_*` references with the corresponding cleaned tables, and refresh. Validate relationships, measures, filters and all three report pages before publishing.
+Open `Dashboard/Dashboard_Loyalty.pbix`, update the PostgreSQL source to `ecommerce_analytics`, replace any legacy `cleaned.stg_*` references with the corresponding cleaned tables, and refresh. Validate relationships, measures, filters and all three report pages before publishing.
 
 ## 🛠️ Technology Stack
 
@@ -205,4 +236,3 @@ Brazilian E-Commerce Public Dataset by Olist — historical e-commerce records c
 Developed as part of the **Digital Egypt Pioneers Initiative (DEPI) — Data Engineering Track**.
 
 The project demonstrates an integrated approach to ETL automation, dimensional modeling, data quality, database performance and business intelligence.
-
