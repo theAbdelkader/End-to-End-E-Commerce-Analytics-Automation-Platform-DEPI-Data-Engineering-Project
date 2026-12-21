@@ -6,14 +6,11 @@
 --   * the fact grain enforced with a UNIQUE constraint
 --   * the fact table RANGE-partitioned by purchase_date_key (one partition per year)
 --   * an ETL run log table for monitoring and recovery
--- Safe to re-run: it drops and recreates the warehouse tables.
+-- Fresh schema only.
 -- ============================================================
 CREATE SCHEMA IF NOT EXISTS warehouse;
 
-DROP TABLE IF EXISTS warehouse.fact_order_items CASCADE;
-DROP TABLE IF EXISTS warehouse.dim_geolocation, warehouse.dim_customers,
-                     warehouse.dim_products, warehouse.dim_sellers,
-                     warehouse.dim_date CASCADE;
+-- Existing tables cause an error. Never discard a published release here.
 
 -- 1. Geolocation dimension (role-playing: customer location and seller location)
 CREATE TABLE warehouse.dim_geolocation (
@@ -92,4 +89,3 @@ CREATE TABLE warehouse.fact_order_items_2018 PARTITION OF warehouse.fact_order_i
     FOR VALUES FROM (20180101) TO (20190101);
 -- Safety net: any date outside the defined years lands here instead of failing the load
 CREATE TABLE warehouse.fact_order_items_default PARTITION OF warehouse.fact_order_items DEFAULT;
-
