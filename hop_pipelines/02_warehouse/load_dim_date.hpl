@@ -38,9 +38,9 @@
        TO_CHAR(d, 'FMDay'),
        EXTRACT(ISODOW  FROM d) IN (6, 7)
 FROM generate_series(
-        (SELECT DATE_TRUNC('year', MIN(order_purchase_timestamp)) FROM cleaned.orders),
+        (SELECT DATE_TRUNC('year', MIN(order_purchase_timestamp)) FROM cleaned_build.orders),
         (SELECT DATE_TRUNC('year', MAX(order_purchase_timestamp)) + INTERVAL '1 year - 1 day'
-           FROM cleaned.orders),
+           FROM cleaned_build.orders),
         INTERVAL '1 day') AS g(d)) AS src(date_key,full_date,year,quarter,month,month_name,day,day_of_week,day_name,is_weekend)</sql>
     <limit>0</limit>
     <execute_each_row>N</execute_each_row>
@@ -64,7 +64,7 @@ FROM generate_series(
     <type>TableOutput</type>
     <name>Load dim_date</name>
     <connection>PostgreSQL_Ecommerce</connection>
-    <schema>warehouse</schema>
+    <schema>warehouse_build</schema>
     <table>dim_date</table>
     <commit>1000</commit>
     <truncate>N</truncate>
