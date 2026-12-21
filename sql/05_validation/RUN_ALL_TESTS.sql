@@ -40,5 +40,30 @@ UNION ALL SELECT 'warehouse','orphan dimension keys',count(*),'FAIL' FROM wareho
 UNION ALL SELECT 'warehouse','review mapping mismatch',count(*),'FAIL' FROM warehouse.fact_order_items f LEFT JOIN (SELECT DISTINCT ON(order_id) order_id,review_score FROM cleaned.order_reviews ORDER BY order_id,review_answer_timestamp DESC NULLS LAST,review_id,review_score) r USING(order_id) WHERE f.review_score IS DISTINCT FROM r.review_score
 UNION ALL SELECT 'analytics','sales view count',abs(count(*)-112650),'FAIL' FROM analytics.vw_sales_obt
 UNION ALL SELECT 'analytics','sales view GMV',CASE WHEN sum(total_gmv)=15843553.24 THEN 0 ELSE 1 END,'FAIL' FROM analytics.vw_sales_obt
+UNION ALL SELECT 'cleaned','invalid payments',count(*),'FAIL' FROM cleaned.order_payments WHERE payment_value IS NULL OR payment_value<0
+UNION ALL SELECT 'cleaned','payment baseline',CASE WHEN sum(payment_value)=16008872.12 THEN 0 ELSE 1 END,'FAIL' FROM cleaned.order_payments
+UNION ALL SELECT 'cleaned','duplicate payment keys',count(*)-count(DISTINCT (order_id,payment_sequential)),'FAIL' FROM cleaned.order_payments
+UNION ALL SELECT 'cleaned','unmapped customer',count(*),'FAIL' FROM cleaned.orders o LEFT JOIN cleaned.customers c USING(customer_id) WHERE c.customer_id IS NULL
+UNION ALL SELECT 'cleaned','carrier before purchase',count(*),'WARN' FROM cleaned.orders WHERE order_delivered_carrier_date<order_purchase_timestamp
+UNION ALL SELECT 'cleaned','carrier before approval',count(*),'WARN' FROM cleaned.orders WHERE order_delivered_carrier_date<order_approved_at
+UNION ALL SELECT 'cleaned','delivery before carrier',count(*),'WARN' FROM cleaned.orders WHERE order_delivered_customer_date<order_delivered_carrier_date
+UNION ALL SELECT 'warehouse','geography role mismatch',count(*),'FAIL' FROM warehouse.fact_order_items f
+JOIN cleaned.orders o ON o.order_id=f.order_id
+JOIN cleaned.order_items i ON (i.order_id,i.order_item_id)=(f.order_id,f.order_item_id)
+JOIN cleaned.customers c ON c.customer_id=o.customer_id
+JOIN cleaned.sellers s ON s.seller_id=i.seller_id
+LEFT JOIN warehouse.dim_geolocation cg ON cg.zip_code_prefix=c.customer_zip_code_prefix::text
+LEFT JOIN warehouse.dim_geolocation sg ON sg.zip_code_prefix=s.seller_zip_code_prefix::text
+WHERE f.customer_geo_key IS DISTINCT FROM coalesce(cg.geo_key,-1) OR f.seller_geo_key IS DISTINCT FROM coalesce(sg.geo_key,-1)
+UNION ALL SELECT 'warehouse','inconsistent order',count(*),'FAIL' FROM (SELECT order_id FROM warehouse.fact_order_items GROUP BY order_id HAVING count(DISTINCT review_score)>1 OR count(review_score) NOT IN (0,count(*)) OR count(DISTINCT purchase_date_key)>1 OR count(DISTINCT order_status)>1) x
+UNION ALL SELECT 'analytics','monthly review or GMV drift',count(*),'FAIL' FROM analytics.vw_monthly_kpis m FULL JOIN (
+ SELECT yr,mo,round(avg(score),2) AS rating,sum(gmv) AS gmv,count(*) AS orders,sum(units) AS units FROM (
+ SELECT extract(year FROM purchase_date) yr,extract(month FROM purchase_date) mo,order_id,min(review_score) score,sum(total_gmv) gmv,count(*) units FROM analytics.vw_sales_obt WHERE order_status NOT IN ('canceled','unavailable') GROUP BY 1,2,3
+ ) x GROUP BY yr,mo
+) e ON m.year=e.yr AND m.month=e.mo WHERE m.avg_review_score IS DISTINCT FROM e.rating OR m.total_gmv IS DISTINCT FROM e.gmv OR m.total_orders IS DISTINCT FROM e.orders OR m.total_items IS DISTINCT FROM e.units
 )
-SELECT stage,test,violations,CASE WHEN violations=0 THEN 'PASS' ELSE severity END AS result FROM checks ORDER BY stage,test;
+SELECT 'T'||lpad(row_number() OVER (ORDER BY stage,test)::text,3,'0') AS test_id,
+stage AS category,test,0 AS expected_violations,violations AS actual_violations,violations,severity,
+CASE WHEN violations=0 THEN 'PASS' ELSE severity END AS result,
+CASE WHEN violations=0 THEN 'Within rule' WHEN severity='WARN' THEN 'Investigate source coverage or chronology' ELSE 'Blocking deviation from the dataset or integrity rule' END AS explanation
+FROM checks ORDER BY stage,test;
