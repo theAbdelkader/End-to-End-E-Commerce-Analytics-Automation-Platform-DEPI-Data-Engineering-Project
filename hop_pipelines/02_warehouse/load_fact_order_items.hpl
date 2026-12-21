@@ -35,19 +35,19 @@
        COALESCE(geo_sell.geo_key, -1),
        i.order_id, i.order_item_id, o.order_status,
        i.price, i.freight_value, r.review_score
-FROM cleaned.order_items i
-JOIN cleaned.orders o            ON o.order_id = i.order_id
-JOIN warehouse.dim_date d            ON d.full_date = o.order_purchase_timestamp::DATE
-LEFT JOIN warehouse.dim_customers c  ON c.customer_id = o.customer_id
-LEFT JOIN warehouse.dim_products p   ON p.product_id  = i.product_id
-LEFT JOIN warehouse.dim_sellers s    ON s.seller_id   = i.seller_id
-LEFT JOIN cleaned.customers raw_c ON raw_c.customer_id = o.customer_id
-LEFT JOIN warehouse.dim_geolocation geo_cust
+FROM cleaned_build.order_items i
+JOIN cleaned_build.orders o            ON o.order_id = i.order_id
+JOIN warehouse_build.dim_date d            ON d.full_date = o.order_purchase_timestamp::DATE
+LEFT JOIN warehouse_build.dim_customers c  ON c.customer_id = o.customer_id
+LEFT JOIN warehouse_build.dim_products p   ON p.product_id  = i.product_id
+LEFT JOIN warehouse_build.dim_sellers s    ON s.seller_id   = i.seller_id
+LEFT JOIN cleaned_build.customers raw_c ON raw_c.customer_id = o.customer_id
+LEFT JOIN warehouse_build.dim_geolocation geo_cust
        ON geo_cust.zip_code_prefix = raw_c.customer_zip_code_prefix::VARCHAR
-LEFT JOIN cleaned.sellers raw_s  ON raw_s.seller_id = i.seller_id
-LEFT JOIN warehouse.dim_geolocation geo_sell
+LEFT JOIN cleaned_build.sellers raw_s  ON raw_s.seller_id = i.seller_id
+LEFT JOIN warehouse_build.dim_geolocation geo_sell
        ON geo_sell.zip_code_prefix = raw_s.seller_zip_code_prefix::VARCHAR
-LEFT JOIN (SELECT DISTINCT ON (order_id) order_id, review_score FROM cleaned.order_reviews ORDER BY order_id, review_answer_timestamp DESC NULLS LAST, review_id, review_score) r         ON r.order_id = i.order_id) AS src(customer_key,product_key,seller_key,purchase_date_key,customer_geo_key,seller_geo_key,order_id,order_item_id,order_status,price,freight_value,review_score)</sql>
+LEFT JOIN (SELECT DISTINCT ON (order_id) order_id, review_score FROM cleaned_build.order_reviews ORDER BY order_id, review_answer_timestamp DESC NULLS LAST, review_id, review_score) r         ON r.order_id = i.order_id) AS src(customer_key,product_key,seller_key,purchase_date_key,customer_geo_key,seller_geo_key,order_id,order_item_id,order_status,price,freight_value,review_score)</sql>
     <limit>0</limit>
     <execute_each_row>N</execute_each_row>
     <variables_active>N</variables_active>
@@ -70,7 +70,7 @@ LEFT JOIN (SELECT DISTINCT ON (order_id) order_id, review_score FROM cleaned.ord
     <type>TableOutput</type>
     <name>Load fact_order_items</name>
     <connection>PostgreSQL_Ecommerce</connection>
-    <schema>warehouse</schema>
+    <schema>warehouse_build</schema>
     <table>fact_order_items</table>
     <commit>1000</commit>
     <truncate>N</truncate>
