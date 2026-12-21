@@ -22,6 +22,13 @@ UNION ALL SELECT 'cleaned','invalid geography',count(*),'FAIL' FROM cleaned.geol
 UNION ALL SELECT 'cleaned','invalid purchase dates',count(*),'WARN' FROM cleaned.orders WHERE order_purchase_timestamp IS NULL OR order_approved_at<order_purchase_timestamp OR order_delivered_customer_date<order_purchase_timestamp
 UNION ALL SELECT 'cleaned','missing purchase dates',count(*),'FAIL' FROM cleaned.orders WHERE order_purchase_timestamp IS NULL
 UNION ALL SELECT 'cleaned','missing item references',count(*),'FAIL' FROM cleaned.order_items i LEFT JOIN cleaned.orders o USING(order_id) LEFT JOIN cleaned.products p USING(product_id) LEFT JOIN cleaned.sellers s USING(seller_id) WHERE o.order_id IS NULL OR p.product_id IS NULL OR s.seller_id IS NULL
+UNION ALL SELECT 'cleaned','invalid payments',count(*),'FAIL' FROM cleaned.order_payments WHERE payment_value IS NULL OR payment_value<0
+UNION ALL SELECT 'cleaned','payment baseline',CASE WHEN sum(payment_value)=16008872.12 THEN 0 ELSE 1 END,'FAIL' FROM cleaned.order_payments
+UNION ALL SELECT 'cleaned','duplicate payment keys',count(*)-count(DISTINCT (order_id,payment_sequential)),'FAIL' FROM cleaned.order_payments
+UNION ALL SELECT 'cleaned','unmapped customer',count(*),'FAIL' FROM cleaned.orders o LEFT JOIN cleaned.customers c USING(customer_id) WHERE c.customer_id IS NULL
+UNION ALL SELECT 'cleaned','carrier before purchase',count(*),'WARN' FROM cleaned.orders WHERE order_delivered_carrier_date<order_purchase_timestamp
+UNION ALL SELECT 'cleaned','carrier before approval',count(*),'WARN' FROM cleaned.orders WHERE order_delivered_carrier_date<order_approved_at
+UNION ALL SELECT 'cleaned','delivery before carrier',count(*),'WARN' FROM cleaned.orders WHERE order_delivered_customer_date<order_delivered_carrier_date
  ) SELECT string_agg(test || ': ' || violations, '; ' ORDER BY test) INTO failure_text FROM checks WHERE severity='FAIL' AND violations<>0;
  IF failure_text IS NOT NULL THEN RAISE EXCEPTION 'cleaned quality gate: %', failure_text; END IF;
 END $$;
