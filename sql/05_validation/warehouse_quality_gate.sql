@@ -20,6 +20,15 @@ UNION ALL SELECT 'warehouse','row-level financial mismatch',count(*),'FAIL' FROM
 UNION ALL SELECT 'warehouse','dimension mapping mismatch',count(*),'FAIL' FROM warehouse.fact_order_items f LEFT JOIN cleaned.order_items i USING(order_id,order_item_id) LEFT JOIN cleaned.orders o ON o.order_id=f.order_id LEFT JOIN warehouse.dim_customers c ON c.customer_key=f.customer_key LEFT JOIN warehouse.dim_products p ON p.product_key=f.product_key LEFT JOIN warehouse.dim_sellers s ON s.seller_key=f.seller_key LEFT JOIN warehouse.dim_date d ON d.date_key=f.purchase_date_key WHERE c.customer_id IS DISTINCT FROM o.customer_id OR p.product_id IS DISTINCT FROM i.product_id OR s.seller_id IS DISTINCT FROM i.seller_id OR d.full_date IS DISTINCT FROM o.order_purchase_timestamp::date OR f.order_status IS DISTINCT FROM o.order_status
 UNION ALL SELECT 'warehouse','orphan dimension keys',count(*),'FAIL' FROM warehouse.fact_order_items f LEFT JOIN warehouse.dim_customers c USING(customer_key) LEFT JOIN warehouse.dim_products p USING(product_key) LEFT JOIN warehouse.dim_sellers s USING(seller_key) LEFT JOIN warehouse.dim_date d ON d.date_key=f.purchase_date_key LEFT JOIN warehouse.dim_geolocation cg ON cg.geo_key=f.customer_geo_key LEFT JOIN warehouse.dim_geolocation sg ON sg.geo_key=f.seller_geo_key WHERE c.customer_key IS NULL OR p.product_key IS NULL OR s.seller_key IS NULL OR d.date_key IS NULL OR cg.geo_key IS NULL OR sg.geo_key IS NULL
 UNION ALL SELECT 'warehouse','review mapping mismatch',count(*),'FAIL' FROM warehouse.fact_order_items f LEFT JOIN (SELECT DISTINCT ON(order_id) order_id,review_score FROM cleaned.order_reviews ORDER BY order_id,review_answer_timestamp DESC NULLS LAST,review_id,review_score) r USING(order_id) WHERE f.review_score IS DISTINCT FROM r.review_score
+UNION ALL SELECT 'warehouse','geography role mismatch',count(*),'FAIL' FROM warehouse.fact_order_items f
+JOIN cleaned.orders o ON o.order_id=f.order_id
+JOIN cleaned.order_items i ON (i.order_id,i.order_item_id)=(f.order_id,f.order_item_id)
+JOIN cleaned.customers c ON c.customer_id=o.customer_id
+JOIN cleaned.sellers s ON s.seller_id=i.seller_id
+LEFT JOIN warehouse.dim_geolocation cg ON cg.zip_code_prefix=c.customer_zip_code_prefix::text
+LEFT JOIN warehouse.dim_geolocation sg ON sg.zip_code_prefix=s.seller_zip_code_prefix::text
+WHERE f.customer_geo_key IS DISTINCT FROM coalesce(cg.geo_key,-1) OR f.seller_geo_key IS DISTINCT FROM coalesce(sg.geo_key,-1)
+UNION ALL SELECT 'warehouse','inconsistent order',count(*),'FAIL' FROM (SELECT order_id FROM warehouse.fact_order_items GROUP BY order_id HAVING count(DISTINCT review_score)>1 OR count(review_score) NOT IN (0,count(*)) OR count(DISTINCT purchase_date_key)>1 OR count(DISTINCT order_status)>1) x
  ) SELECT string_agg(test || ': ' || violations, '; ' ORDER BY test) INTO failure_text FROM checks WHERE severity='FAIL' AND violations<>0;
  IF failure_text IS NOT NULL THEN RAISE EXCEPTION 'warehouse quality gate: %', failure_text; END IF;
 END $$;
