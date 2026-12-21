@@ -2,7 +2,7 @@
 -- 06_create_analytics_views.sql
 -- Semantic & Reporting Layer (schema: analytics) for Power BI.
 -- Run AFTER 02_create_warehouse_tables.sql and Apache Hop warehouse pipelines
--- (since DROP ... CASCADE in 02 drops dependent views).
+-- Keep the sales view at one row per order item.
 -- ============================================================
 CREATE SCHEMA IF NOT EXISTS analytics;
 -- 1. Master Denormalized Sales View (Item Grain - One Big Table)
@@ -55,26 +55,26 @@ FROM warehouse.fact_order_items f
     JOIN warehouse.dim_geolocation cg ON f.customer_geo_key = cg.geo_key
     JOIN warehouse.dim_geolocation sg ON f.seller_geo_key = sg.geo_key;
 -- 2. Monthly KPIs & Month-over-Month (MoM) Growth
-CREATE OR REPLACE VIEW analytics.vw_monthly_kpis AS WITH monthly_base AS (
-        SELECT d.year,
-            d.month,
-            d.month_name,
-            COUNT(DISTINCT f.order_id) AS total_orders,
-            COUNT(*) AS total_items,
-            ROUND(SUM(f.price), 2) AS product_revenue,
-            ROUND(SUM(f.freight_value), 2) AS freight_revenue,
-            ROUND(SUM(f.price + f.freight_value), 2) AS total_gmv,
-            ROUND(
-                SUM(f.price) / NULLIF(COUNT(DISTINCT f.order_id), 0),
-                2
-            ) AS avg_order_value,
-            ROUND(AVG(f.review_score)::NUMERIC, 2) AS avg_review_score
+CREATE OR REPLACE VIEW analytics.vw_monthly_kpis AS WITH order_base AS (
+        SELECT d.year, d.month, d.month_name, f.order_id,
+               COUNT(*) AS units, SUM(f.price) AS products,
+               SUM(f.freight_value) AS freight,
+               MAX(f.review_score) AS score
         FROM warehouse.fact_order_items f
-            JOIN warehouse.dim_date d ON f.purchase_date_key = d.date_key
+        JOIN warehouse.dim_date d ON d.date_key = f.purchase_date_key
         WHERE f.order_status NOT IN ('canceled', 'unavailable')
-        GROUP BY d.year,
-            d.month,
-            d.month_name
+        GROUP BY d.year, d.month, d.month_name, f.order_id
+    ), monthly_base AS (
+        SELECT year, month, month_name,
+               COUNT(*) AS total_orders,
+               SUM(units)::bigint AS total_items,
+               ROUND(SUM(products), 2) AS product_revenue,
+               ROUND(SUM(freight), 2) AS freight_revenue,
+               ROUND(SUM(products + freight), 2) AS total_gmv,
+               ROUND(SUM(products) / NULLIF(COUNT(*), 0), 2) AS avg_order_value,
+               ROUND(AVG(score)::numeric, 2) AS avg_review_score
+        FROM order_base
+        GROUP BY year, month, month_name
     )
 SELECT *,
     ROUND(
