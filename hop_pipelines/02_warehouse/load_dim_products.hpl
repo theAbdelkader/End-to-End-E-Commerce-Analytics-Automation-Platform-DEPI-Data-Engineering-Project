@@ -27,7 +27,7 @@ SELECT
     product_length_cm,
     product_height_cm,
     product_width_cm
-FROM cleaned.products
+FROM cleaned_build.products
 
 UNION ALL
 
@@ -63,7 +63,7 @@ SELECT
     <type>TableOutput</type>
     <name>Load dim_products</name>
     <connection>PostgreSQL_Ecommerce</connection>
-    <schema>warehouse</schema>
+    <schema>warehouse_build</schema>
     <table>dim_products</table>
     <commit>1000</commit>
     <truncate>N</truncate>
