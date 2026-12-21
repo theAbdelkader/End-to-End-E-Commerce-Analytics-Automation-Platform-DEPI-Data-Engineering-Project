@@ -201,7 +201,7 @@
     <type>TableOutput</type>
     <name>Load cleaned.products</name>
     <connection>PostgreSQL_Ecommerce</connection>
-    <schema>cleaned</schema>
+    <schema>cleaned_build</schema>
     <table>products</table>
     <commit>1000</commit>
     <truncate>N</truncate>
@@ -356,7 +356,7 @@
   </transform>
   <transform>
     <type>IfNull</type>
-    <name>Fill Missing Category &amp; Specs</name>
+    <name>Fill Missing Categories</name>
     <fields>
       <field>
         <name>product_category_name</name>
@@ -370,48 +370,13 @@
         <mask />
         <set_empty_string>N</set_empty_string>
       </field>
-      <field>
-        <name>product_name_lenght</name>
-        <value>0</value>
-        <mask />
-        <set_empty_string>N</set_empty_string>
-      </field>
-      <field>
-        <name>product_description_lenght</name>
-        <value>0</value>
-        <mask />
-        <set_empty_string>N</set_empty_string>
-      </field>
-      <field>
-        <name>product_photos_qty</name>
-        <value>0</value>
-        <mask />
-        <set_empty_string>N</set_empty_string>
-      </field>
-      <field>
-        <name>product_weight_g</name>
-        <value>0</value>
-        <mask />
-        <set_empty_string>N</set_empty_string>
-      </field>
-      <field>
-        <name>product_length_cm</name>
-        <value>0</value>
-        <mask />
-        <set_empty_string>N</set_empty_string>
-      </field>
-      <field>
-        <name>product_width_cm</name>
-        <value>0</value>
-        <mask />
-        <set_empty_string>N</set_empty_string>
-      </field>
-      <field>
-        <name>product_height_cm</name>
-        <value>0</value>
-        <mask />
-        <set_empty_string>N</set_empty_string>
-      </field>
+      
+      
+      
+      
+      
+      
+      
     </fields>
     <valuetypes />
     <selectFields>Y</selectFields>
@@ -532,11 +497,11 @@
     </hop>
     <hop>
       <from>Stream lookup</from>
-      <to>Fill Missing Category &amp; Specs</to>
+      <to>Fill Missing Categories</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Fill Missing Category &amp; Specs</from>
+      <from>Fill Missing Categories</from>
       <to>Select values</to>
       <enabled>Y</enabled>
     </hop>
