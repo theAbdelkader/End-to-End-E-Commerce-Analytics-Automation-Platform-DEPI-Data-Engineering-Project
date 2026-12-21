@@ -173,7 +173,7 @@
     <type>TableOutput</type>
     <name>Load cleaned.customers</name>
     <connection>PostgreSQL_Ecommerce</connection>
-    <schema>cleaned</schema>
+    <schema>cleaned_build</schema>
     <table>customers</table>
     <commit>1000</commit>
     <truncate>N</truncate>
