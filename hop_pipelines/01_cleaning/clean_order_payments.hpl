@@ -152,7 +152,7 @@
         <jsScript_name>Script 1</jsScript_name>
         <jsScript_script>//Script here
 
-var payment_value = Math.max(Number(payment_value), 0);</jsScript_script>
+if (payment_value == null || String(payment_value).trim() == "" || !isFinite(Number(payment_value)) || Number(payment_value) &lt; 0) throw new Error("Invalid payment_value"); var payment_value = Number(payment_value);</jsScript_script>
       </jsScript>
     </jsScripts>
     <fields>
@@ -183,7 +183,7 @@ var payment_value = Math.max(Number(payment_value), 0);</jsScript_script>
     <type>TableOutput</type>
     <name>Load cleaned.order_payments</name>
     <connection>PostgreSQL_Ecommerce</connection>
-    <schema>cleaned</schema>
+    <schema>cleaned_build</schema>
     <table>order_payments</table>
     <commit>1000</commit>
     <truncate>N</truncate>
