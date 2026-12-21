@@ -1,0 +1,969 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R] /Count 14 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1734 >>
+stream
+0.063 0.157 0.247 rg 0 0 595 842 re f
+0.420 0.894 0.796 rg 44 792 34 6 re f
+BT /B 10 Tf 0.420 0.894 0.796 rg 44 766 Td (DEPI     /     DATA ENGINEERING                                      DECEMBER 2026) Tj ET
+BT /B 36 Tf 1.000 1.000 1.000 rg 43 671 Td (End-to-End E-Commerce) Tj ET
+BT /B 36 Tf 1.000 1.000 1.000 rg 43 622 Td (Analytics & Automation) Tj ET
+BT /B 36 Tf 0.420 0.894 0.796 rg 43 573 Td (Platform) Tj ET
+BT /R 15 Tf 1.000 1.000 1.000 rg 46 526 Td (Technical documentation    /    Graduation project) Tj ET
+0.090 0.239 0.341 rg 45 281 156 121 re f
+0.420 0.894 0.796 rg 45 399 156 3 re f
+BT /B 10 Tf 0.420 0.894 0.796 rg 57 362 Td (01   /   INGEST) Tj ET
+BT /B 17 Tf 1.000 1.000 1.000 rg 57 326 Td (9 CSV files) Tj ET
+BT /R 11 Tf 1.000 1.000 1.000 rg 57 302 Td (Apache Hop) Tj ET
+0.090 0.239 0.341 rg 219 281 156 121 re f
+0.420 0.894 0.796 rg 219 399 156 3 re f
+BT /B 10 Tf 0.420 0.894 0.796 rg 231 362 Td (02   /   MODEL) Tj ET
+BT /B 17 Tf 1.000 1.000 1.000 rg 231 326 Td (5 dimensions) Tj ET
+BT /R 11 Tf 1.000 1.000 1.000 rg 231 302 Td (PostgreSQL) Tj ET
+0.090 0.239 0.341 rg 393 281 156 121 re f
+0.420 0.894 0.796 rg 393 399 156 3 re f
+BT /B 10 Tf 0.420 0.894 0.796 rg 405 362 Td (03   /   REPORT) Tj ET
+BT /B 17 Tf 1.000 1.000 1.000 rg 405 326 Td (6 SQL views) Tj ET
+BT /R 11 Tf 1.000 1.000 1.000 rg 405 302 Td (Power BI) Tj ET
+0.267 0.384 0.475 RG 1 w 45 215 m 550 215 l S
+BT /B 12 Tf 0.420 0.894 0.796 rg 45 169 Td (DIGITAL EGYPT PIONEERS INITIATIVE) Tj ET
+BT /R 14 Tf 1.000 1.000 1.000 rg 45 140 Td (Apache Hop     /     PostgreSQL     /     Power BI) Tj ET
+BT /B 11 Tf 1.000 1.000 1.000 rg 45 67 Td (Team lead   Ahmed Mohamed) Tj ET
+BT /R 11 Tf 1.000 1.000 1.000 rg 351 67 Td (Instructor   Abdelrahman Ashraf) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5036 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     02) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (OVERVIEW) Tj ET
+BT /B 26 Tf 0.063 0.157 0.247 rg 44 720 Td (What the platform measures) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (Olist records purchases, products, reviews and payments in separate files. The platform) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (connects them while preserving what each row represents. That lets a store manager) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 655.96 Td (compare revenue, freight and customer activity without counting the same payment) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 638.4399999999999 Td (several times.) Tj ET
+0.000 0.467 0.435 RG 2 w 45 604.92 m 202 604.92 l S
+BT /B 23 Tf 0.063 0.157 0.247 rg 45 575.92 Td (99,441) Tj ET
+BT /R 10 Tf 0.278 0.388 0.478 rg 45 558.92 Td (Orders) Tj ET
+0.000 0.467 0.435 RG 2 w 217 604.92 m 374 604.92 l S
+BT /B 23 Tf 0.063 0.157 0.247 rg 217 575.92 Td (112,650) Tj ET
+BT /R 10 Tf 0.278 0.388 0.478 rg 217 558.92 Td (Order items) Tj ET
+0.000 0.467 0.435 RG 2 w 389 604.92 m 546 604.92 l S
+BT /B 23 Tf 0.063 0.157 0.247 rg 389 575.92 Td (15.84M) Tj ET
+BT /R 10 Tf 0.278 0.388 0.478 rg 389 558.92 Td (GMV in BRL) Tj ET
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 524.92 Td (Guide to the report) Tj ET
+0.063 0.157 0.247 rg 45 479.91999999999996 505 28 re f
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 53 490.91999999999996 Td (Pages) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 133.8 490.91999999999996 Td (Section) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 330.75 490.91999999999996 Td (Key question) Tj ET
+0.945 0.961 0.973 rg 45 451.91999999999996 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 462.91999999999996 Td (03-04) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 133.8 462.91999999999996 Td (People and requirements) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 330.75 462.91999999999996 Td (Who owns each decision?) Tj ET
+1.000 1.000 1.000 rg 45 423.91999999999996 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 434.91999999999996 Td (05-06) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 133.8 434.91999999999996 Td (Source data and cleaning) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 330.75 434.91999999999996 Td (What enters the warehouse?) Tj ET
+0.945 0.961 0.973 rg 45 395.91999999999996 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 406.91999999999996 Td (07-09) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 133.8 406.91999999999996 Td (Architecture and publishing) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 330.75 406.91999999999996 Td (How does a full load work?) Tj ET
+1.000 1.000 1.000 rg 45 367.91999999999996 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 378.91999999999996 Td (10-11) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 133.8 378.91999999999996 Td (Reporting and finance) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 330.75 378.91999999999996 Td (How are KPIs reconciled?) Tj ET
+0.945 0.961 0.973 rg 45 339.91999999999996 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 350.91999999999996 Td (12-13) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 133.8 350.91999999999996 Td (Testing and operations) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 330.75 350.91999999999996 Td (What did the runs establish?) Tj ET
+1.000 1.000 1.000 rg 45 311.91999999999996 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 322.91999999999996 Td (14) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 133.8 322.91999999999996 Td (Design context and sources) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 330.75 322.91999999999996 Td (Where do the definitions come from?) Tj ET
+0.812 0.871 0.894 RG 1 w 45 311.91999999999996 m 550 311.91999999999996 l S
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 280.91999999999996 Td (Scope of the figures) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 257.91999999999996 Td (The financial baseline includes every item in the source, including items on canceled and) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 241.13 Td (unavailable orders. Monthly performance reports exclude those two statuses. A report total is) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 224.34000000000003 Td (comparable to a source total only when both use the same filters.) Tj ET
+0.910 0.961 0.953 rg 45 129.55000000000007 505 73 re f
+0.000 0.467 0.435 rg 45 129.55000000000007 3 73 re f
+BT /B 11.5 Tf 0.000 0.467 0.435 rg 59 182.55000000000007 Td (Currency and period) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 163.55000000000007 Td (All amounts use Brazilian reais \(BRL\). The purchase calendar covers 2016 through 2018. The) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 148.55000000000007 Td (source is a historical snapshot of the Brazilian marketplace.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (02   /   14) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 4431 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     03) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (PROJECT TEAM) Tj ET
+BT /B 26 Tf 0.063 0.157 0.247 rg 44 720 Td (Technical leadership and delivery) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (Ahmed Mohamed led the five-person team and carried out most of the technical) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (implementation. His responsibilities combined hands-on engineering, coordination and the) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 655.96 Td (technical review of the integrated platform.) Tj ET
+0.910 0.961 0.953 rg 45 540.4399999999999 505 88 re f
+0.000 0.467 0.435 rg 45 540.4399999999999 3 88 re f
+BT /B 11.5 Tf 0.000 0.467 0.435 rg 59 608.4399999999999 Td (Ahmed Mohamed  /  Team Lead & Principal Contributor) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 589.4399999999999 Td (Supervised the team, coordinated delivery and implemented source ingestion and extraction.) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 574.4399999999999 Td (Reviewed and refined the ETL pipelines and the dimensional warehouse end to end, checking) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 559.4399999999999 Td (how data moved from the source files into reporting.) Tj ET
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 510.43999999999994 Td (Workstream contributions) Tj ET
+0.063 0.157 0.247 rg 45 465.43999999999994 505 28 re f
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 53 476.43999999999994 Td (Team member) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 174.2 476.43999999999994 Td (Workstream) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 310.55 476.43999999999994 Td (Contribution) Tj ET
+0.945 0.961 0.973 rg 45 409.43999999999994 505 56 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 448.43999999999994 Td (Mariam Taleb) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 174.2 448.43999999999994 Td (ETL and cleaning) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 310.55 448.43999999999994 Td (Worked on source transformations, field) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 310.55 434.43999999999994 Td (standardization and the treatment of missing) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 310.55 420.43999999999994 Td (values.) Tj ET
+1.000 1.000 1.000 rg 45 367.43999999999994 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 392.43999999999994 Td (Aya Sharawy) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 174.2 392.43999999999994 Td (Warehouse and SQL) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 310.55 392.43999999999994 Td (Worked on the dimensional model, relational) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 310.55 378.43999999999994 Td (structures and SQL used for reporting.) Tj ET
+0.945 0.961 0.973 rg 45 325.43999999999994 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 350.43999999999994 Td (Mahmoud Tarek) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 174.2 350.43999999999994 Td (Dashboard and analytics) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 310.55 350.43999999999994 Td (Developed Power BI visualizations and) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 310.55 336.43999999999994 Td (organized business metrics for analysis.) Tj ET
+1.000 1.000 1.000 rg 45 283.43999999999994 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 308.43999999999994 Td (Ismail Salah) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 174.2 308.43999999999994 Td (Automation and) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 174.2 294.43999999999994 Td (integration) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 310.55 308.43999999999994 Td (Connected pipeline stages and coordinated their) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 310.55 294.43999999999994 Td (execution within the ETL workflow.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 283.43999999999994 m 550 283.43999999999994 l S
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 252.43999999999994 Td (Academic supervision) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 229.43999999999994 Td (Abdelrahman Ashraf taught the Data Engineering track for this Digital Egypt Pioneers) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 212.64999999999998 Td (Initiative \(DEPI\) graduation project.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (03   /   14) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 4803 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     04) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (REQUIREMENTS) Tj ET
+BT /B 23.615316838050212 Tf 0.063 0.157 0.247 rg 44 720 Td (Business questions and acceptance criteria) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (The project supports store managers, analysts and data engineers. Each question below) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (has a specific reporting unit and an observable check.) Tj ET
+0.063 0.157 0.247 rg 45 617.96 505 28 re f
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 53 628.96 Td (User need) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 194.4 628.96 Td (Implementation) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 376.2 628.96 Td (Acceptance evidence) Tj ET
+0.945 0.961 0.973 rg 45 575.96 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 600.96 Td (Sales performance) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 194.4 600.96 Td (Aggregate prices and freight by) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 194.4 586.96 Td (purchase month.) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 376.2 600.96 Td (Reconcile each total to item-level) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 376.2 586.96 Td (values using identical order filters.) Tj ET
+1.000 1.000 1.000 rg 45 519.96 505 56 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 558.96 Td (Customer retention) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 194.4 558.96 Td (Group orders by) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 194.4 544.96 Td (customer_unique_id.) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 376.2 558.96 Td (Count distinct orders per person,) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 376.2 544.96 Td (even when an order has several) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 376.2 530.96 Td (items.) Tj ET
+0.945 0.961 0.973 rg 45 477.96000000000004 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 502.96 Td (Regional demand) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 194.4 502.96 Td (Resolve buyer and seller ZIP) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 194.4 488.96 Td (prefixes separately.) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 376.2 502.96 Td (Check both geography keys) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 376.2 488.96 Td (against their source prefixes.) Tj ET
+1.000 1.000 1.000 rg 45 435.96 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 460.96 Td (Delivery performance) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 194.4 460.96 Td (Compare actual and estimated) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 194.4 446.96 Td (delivery dates at order level.) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 376.2 460.96 Td (Separate pending and canceled) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 376.2 446.96 Td (orders from completed deliveries.) Tj ET
+0.945 0.961 0.973 rg 45 379.96 505 56 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 418.96 Td (Repeatable reporting) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 194.4 418.96 Td (Run one full-load workflow with) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 194.4 404.96 Td (three quality gates.) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 376.2 418.96 Td (Inspect run status, validation) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 376.2 404.96 Td (results and the saved prior) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 376.2 390.96 Td (release.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 379.96 m 550 379.96 l S
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 348.96 Td (Why the reporting unit matters) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 325.96000000000004 Td (Consider an order with three items, two payments and one review. Joining every item to) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 309.1700000000001 Td (every payment creates six rows. The platform keeps payments at order level. For the monthly) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 292.3800000000001 Td (rating, the order contributes one score regardless of basket size.) Tj ET
+0.910 0.961 0.953 rg 45 182.59000000000015 505 88 re f
+0.000 0.467 0.435 rg 45 182.59000000000015 3 88 re f
+BT /B 11.5 Tf 0.000 0.467 0.435 rg 59 250.59000000000015 Td (Operational boundary) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 231.59000000000015 Td (Apache Hop handles extraction, transformation and loading. PostgreSQL manages data) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 216.59000000000015 Td (structures, controls and reporting views. Power BI consumes the published data through a) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 201.59000000000015 Td (separate refresh.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (04   /   14) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 4903 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     05) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (SOURCE INVENTORY) Tj ET
+BT /B 26 Tf 0.063 0.157 0.247 rg 44 720 Td (Nine files, three reporting units) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (The source is the Brazilian E-Commerce Public Dataset by Olist. The eight entity files and) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (one translation file provide the raw inputs for a complete reload.) Tj ET
+0.063 0.157 0.247 rg 45 617.96 505 28 re f
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 53 628.96 Td (Source) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 204.5 628.96 Td (Rows) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 295.4 628.96 Td (Record meaning or key) Tj ET
+0.945 0.961 0.973 rg 45 575.96 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 600.96 Td (Customers) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 204.5 600.96 Td (99,441) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 295.4 600.96 Td (Customer ID attached to an order. 96,096 distinct) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 295.4 586.96 Td (customer_unique_id values identify people.) Tj ET
+1.000 1.000 1.000 rg 45 547.96 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 558.96 Td (Orders) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 204.5 558.96 Td (99,441) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 295.4 558.96 Td (One order, its status and lifecycle timestamps.) Tj ET
+0.945 0.961 0.973 rg 45 505.96000000000004 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 530.96 Td (Order items) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 204.5 530.96 Td (112,650) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 295.4 530.96 Td (One item within an order, identified by order_id and) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 295.4 516.96 Td (order_item_id.) Tj ET
+1.000 1.000 1.000 rg 45 477.96 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 488.96 Td (Payments) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 204.5 488.96 Td (103,886) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 295.4 488.96 Td (One payment sequence within an order.) Tj ET
+0.945 0.961 0.973 rg 45 449.96 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 460.96 Td (Reviews) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 204.5 460.96 Td (99,224) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 295.4 460.96 Td (One review record. Some orders have several.) Tj ET
+1.000 1.000 1.000 rg 45 421.96 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 432.96 Td (Products) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 204.5 432.96 Td (32,951) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 295.4 432.96 Td (One product and its category and measurements.) Tj ET
+0.945 0.961 0.973 rg 45 393.96 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 404.96 Td (Sellers) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 204.5 404.96 Td (3,095) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 295.4 404.96 Td (One seller and its location fields.) Tj ET
+1.000 1.000 1.000 rg 45 365.96 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 376.96 Td (Geolocation) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 204.5 376.96 Td (1,000,163) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 295.4 376.96 Td (One geographic observation for a ZIP prefix.) Tj ET
+0.945 0.961 0.973 rg 45 337.96 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 348.96 Td (Category translation) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 204.5 348.96 Td (71) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 295.4 348.96 Td (One Portuguese category and its English label.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 337.96 m 550 337.96 l S
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 306.96000000000004 Td (How order coverage varies) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 283.96000000000004 Td (Of 99,441 orders, 98,666 have at least one item. A further 775 appear only outside the item) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 267.1700000000001 Td (fact, including 603 unavailable and 164 canceled orders. The order-level reporting view) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 250.3800000000001 Td (preserves their payment and logistics records.) Tj ET
+0.910 0.961 0.953 rg 45 155.59000000000015 505 73 re f
+0.000 0.467 0.435 rg 45 155.59000000000015 3 73 re f
+BT /B 11.5 Tf 0.000 0.467 0.435 rg 59 208.59000000000015 Td (Parsing rule) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 189.59000000000015 Td (Review text contains embedded line breaks in 3,852 records. The CSV reader respects) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 174.59000000000015 Td (quoted multiline fields so a physical line break does not create another review.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (05   /   14) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 5438 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     06) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (DATA PREPARATION) Tj ET
+BT /B 26 Tf 0.063 0.157 0.247 rg 44 720 Td (Eight cleaning pipelines) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (The master workflow reads files from data/raw under the Hop project root. Each pipeline) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (writes transformed rows to cleaned_build. The products pipeline reads the translation file) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 655.96 Td (as its second input.) Tj ET
+0.063 0.157 0.247 rg 45 600.4399999999999 505 28 re f
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 53 611.4399999999999 Td (#) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 93.4 611.4399999999999 Td (Pipeline) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 239.85 611.4399999999999 Td (Transformation and control) Tj ET
+0.945 0.961 0.973 rg 45 558.4399999999999 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 583.4399999999999 Td (01) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 93.4 583.4399999999999 Td (clean_geolocation) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 583.4399999999999 Td (Average coordinates by prefix, select frequent city and state) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 569.4399999999999 Td (labels and round coordinates to six decimals.) Tj ET
+1.000 1.000 1.000 rg 45 516.4399999999999 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 541.4399999999999 Td (02) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 93.4 541.4399999999999 Td (clean_customers) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 541.4399999999999 Td (Trim identifiers, format city names and standardize state) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 527.4399999999999 Td (codes. Keep the person identifier.) Tj ET
+0.945 0.961 0.973 rg 45 474.43999999999994 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 499.43999999999994 Td (03) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 93.4 499.43999999999994 Td (clean_sellers) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 499.43999999999994 Td (Normalize seller labels and preserve the seller ZIP prefix for) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 485.43999999999994 Td (geographic matching.) Tj ET
+1.000 1.000 1.000 rg 45 432.43999999999994 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 457.43999999999994 Td (04) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 93.4 457.43999999999994 Td (clean_products) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 457.43999999999994 Td (Look up English categories. Keep missing measurements null) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 443.43999999999994 Td (and mark missing category names as unknown.) Tj ET
+0.945 0.961 0.973 rg 45 390.43999999999994 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 415.43999999999994 Td (05) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 93.4 415.43999999999994 Td (clean_orders) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 415.43999999999994 Td (Standardize order status and parse purchase, approval, carrier,) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 401.43999999999994 Td (delivery and estimated dates.) Tj ET
+1.000 1.000 1.000 rg 45 348.43999999999994 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 373.43999999999994 Td (06) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 93.4 373.43999999999994 Td (clean_order_items) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 373.43999999999994 Td (Validate item price and freight. Reject missing, negative or) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 359.43999999999994 Td (invalid amounts. Zero freight remains valid.) Tj ET
+0.945 0.961 0.973 rg 45 306.43999999999994 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 331.43999999999994 Td (07) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 93.4 331.43999999999994 Td (clean_order_payments) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 331.43999999999994 Td (Normalize payment types and check amounts before loading) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 317.43999999999994 Td (payment sequences.) Tj ET
+1.000 1.000 1.000 rg 45 264.43999999999994 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 289.43999999999994 Td (08) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 93.4 289.43999999999994 Td (clean_order_reviews) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 289.43999999999994 Td (Read quoted comments, normalize whitespace and preserve) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 239.85 275.43999999999994 Td (review scores and timestamps.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 264.43999999999994 m 550 264.43999999999994 l S
+0.910 0.961 0.953 rg 45 170.43999999999994 505 73 re f
+0.000 0.467 0.435 rg 45 170.43999999999994 3 73 re f
+BT /B 11.5 Tf 0.000 0.467 0.435 rg 59 223.43999999999994 Td (Source coverage) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 204.43999999999994 Td (610 products have no category. Another 13 products have a category without an English) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 189.43999999999994 Td (translation. Analysts should distinguish those cases when measuring category coverage.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (06   /   14) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 4569 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     07) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (ARCHITECTURE) Tj ET
+BT /B 26 Tf 0.063 0.157 0.247 rg 44 720 Td (From source files to published data) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (One Apache Hop workflow coordinates a full reload. Candidate schemas hold transformed) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (data while the published schemas remain available to readers.) Tj ET
+0.910 0.961 0.953 rg 45 594.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 54 622.96 Td (Olist) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 54 606.96 Td (9 source files) Tj ET
+0.000 0.467 0.435 RG 1.5 w 194 617.96 m 223 617.96 l S
+0.000 0.467 0.435 RG 1.5 w 218 617.96 m 213 621.96 l S
+0.000 0.467 0.435 RG 1.5 w 218 617.96 m 213 613.96 l S
+0.910 0.961 0.953 rg 223 594.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 232 622.96 Td (Apache Hop) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 232 606.96 Td (8 cleaning pipelines) Tj ET
+0.000 0.467 0.435 RG 1.5 w 372 617.96 m 401 617.96 l S
+0.000 0.467 0.435 RG 1.5 w 396 617.96 m 391 621.96 l S
+0.000 0.467 0.435 RG 1.5 w 396 617.96 m 391 613.96 l S
+0.910 0.961 0.953 rg 401 594.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 410 622.96 Td (Cleaned tables) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 410 606.96 Td (Validated inputs) Tj ET
+0.000 0.467 0.435 RG 1.5 w 476 594.96 m 476 575.96 l S
+0.000 0.467 0.435 RG 1.5 w 476 579.96 m 472 584.96 l S
+0.000 0.467 0.435 RG 1.5 w 476 579.96 m 480 584.96 l S
+0.910 0.961 0.953 rg 401 530.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 410 558.96 Td (Star schema) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 410 542.96 Td (6 loading pipelines) Tj ET
+0.000 0.467 0.435 RG 1.5 w 401 553.96 m 372 553.96 l S
+0.000 0.467 0.435 RG 1.5 w 377 553.96 m 382 557.96 l S
+0.000 0.467 0.435 RG 1.5 w 377 553.96 m 382 549.96 l S
+0.910 0.961 0.953 rg 223 530.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 232 558.96 Td (SQL analytics) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 232 542.96 Td (6 published views) Tj ET
+0.000 0.467 0.435 RG 1.5 w 223 553.96 m 194 553.96 l S
+0.000 0.467 0.435 RG 1.5 w 199 553.96 m 204 557.96 l S
+0.000 0.467 0.435 RG 1.5 w 199 553.96 m 204 549.96 l S
+0.063 0.157 0.247 rg 45 530.96 149 45 re f
+BT /B 10.5 Tf 1.000 1.000 1.000 rg 54 558.96 Td (Power BI) Tj ET
+BT /R 9.4 Tf 0.420 0.894 0.796 rg 54 542.96 Td (3 reporting pages) Tj ET
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 496.96 Td (Where the data lives) Tj ET
+0.063 0.157 0.247 rg 45 451.96 505 28 re f
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 53 462.96 Td (Layer) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 184.3 462.96 Td (Candidate schema) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 350.95000000000005 462.96 Td (Published schema and purpose) Tj ET
+0.945 0.961 0.973 rg 45 423.96 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 434.96 Td (Preparation) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 184.3 434.96 Td (cleaned_build) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 350.95000000000005 434.96 Td (cleaned holds eight cleaned tables.) Tj ET
+1.000 1.000 1.000 rg 45 395.96 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 406.96 Td (Warehouse) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 184.3 406.96 Td (warehouse_build) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 350.95000000000005 406.96 Td (warehouse holds the star schema.) Tj ET
+0.945 0.961 0.973 rg 45 367.96 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 378.96 Td (Reports) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 184.3 378.96 Td (analytics_build) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 350.95000000000005 378.96 Td (analytics exposes six reporting views.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 367.96 m 550 367.96 l S
+0.910 0.961 0.953 rg 45 273.96 505 73 re f
+0.000 0.467 0.435 rg 45 273.96 3 73 re f
+BT /B 11.5 Tf 0.000 0.467 0.435 rg 59 326.96000000000004 Td (Database boundary) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 307.96000000000004 Td (The PostgreSQL database is ecommerce_analytics. The etl_control schema holds the run log) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 292.96000000000004 Td (independently of the three data schemas. No permanent raw staging schema is required.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (07   /   14) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 5206 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     08) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (DIMENSIONAL MODEL) Tj ET
+BT /B 26 Tf 0.063 0.157 0.247 rg 44 720 Td (One fact, five dimensions) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (The business key of fact_order_items is the pair \(order_id, order_item_id\). The fact stores) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (price, freight, order status and the selected review score. Six foreign keys link it to five) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 655.96 Td (dimensions.) Tj ET
+0.000 0.467 0.435 RG 1.5 w 185 594.4399999999999 m 215 542.4399999999999 l S
+0.000 0.467 0.435 RG 1.5 w 380 542.4399999999999 m 410 594.4399999999999 l S
+0.000 0.467 0.435 RG 1.5 w 185 532.4399999999999 m 215 526.4399999999999 l S
+0.000 0.467 0.435 RG 1.5 w 380 526.4399999999999 m 410 532.4399999999999 l S
+0.000 0.467 0.435 RG 1.5 w 185 470.43999999999994 m 215 510.43999999999994 l S
+0.000 0.467 0.435 RG 1.5 w 380 510.43999999999994 m 410 470.43999999999994 l S
+0.910 0.961 0.953 rg 45 571.4399999999999 140 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 54 599.4399999999999 Td (dim_customers) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 54 583.4399999999999 Td (customer_key) Tj ET
+0.910 0.961 0.953 rg 45 509.43999999999994 140 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 54 537.4399999999999 Td (dim_products) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 54 521.4399999999999 Td (product_key) Tj ET
+0.910 0.961 0.953 rg 45 447.43999999999994 140 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 54 475.43999999999994 Td (dim_sellers) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 54 459.43999999999994 Td (seller_key) Tj ET
+0.910 0.961 0.953 rg 410 571.4399999999999 140 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 419 599.4399999999999 Td (dim_date) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 419 583.4399999999999 Td (purchase_date_key) Tj ET
+0.910 0.961 0.953 rg 410 509.43999999999994 140 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 419 537.4399999999999 Td (dim_geolocation) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 419 521.4399999999999 Td (customer_geo_key) Tj ET
+0.910 0.961 0.953 rg 410 447.43999999999994 140 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 419 475.43999999999994 Td (dim_geolocation) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 419 459.43999999999994 Td (seller_geo_key) Tj ET
+0.063 0.157 0.247 rg 215 480.43999999999994 165 95 re f
+BT /B 14 Tf 1.000 1.000 1.000 rg 226 552.4399999999999 Td (fact_order_items) Tj ET
+BT /R 10 Tf 0.420 0.894 0.796 rg 226 531.4399999999999 Td (order_id + order_item_id) Tj ET
+BT /R 10 Tf 1.000 1.000 1.000 rg 226 510.43999999999994 Td (Price, freight, status) Tj ET
+BT /R 10 Tf 1.000 1.000 1.000 rg 226 495.43999999999994 Td (and review score) Tj ET
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 415.43999999999994 Td (Placement and integrity) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 392.43999999999994 Td (PostgreSQL partitions the fact by purchase_date_key. Its primary key combines fact_id and) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 375.6499999999999 Td (purchase_date_key. The unique constraint also includes the purchase date, so a separate test) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 358.8599999999999 Td (checks the business key across all partitions.) Tj ET
+0.063 0.157 0.247 rg 45 309.0699999999999 505 28 re f
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 53 320.06999999999994 Td (2016) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 148.95 320.06999999999994 Td (2017) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 244.89999999999998 320.06999999999994 Td (2018) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 340.84999999999997 320.06999999999994 Td (Default) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 436.79999999999995 320.06999999999994 Td (Total items) Tj ET
+0.945 0.961 0.973 rg 45 281.06999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 292.06999999999994 Td (370) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 148.95 292.06999999999994 Td (50,864) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 244.89999999999998 292.06999999999994 Td (61,416) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 340.84999999999997 292.06999999999994 Td (0) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 436.79999999999995 292.06999999999994 Td (112,650) Tj ET
+0.812 0.871 0.894 RG 1 w 45 281.06999999999994 m 550 281.06999999999994 l S
+0.910 0.961 0.953 rg 45 187.06999999999994 505 73 re f
+0.000 0.467 0.435 rg 45 187.06999999999994 3 73 re f
+BT /B 11.5 Tf 0.000 0.467 0.435 rg 59 240.06999999999994 Td (Geography has two roles) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 221.06999999999994 Td (The customer and seller each resolve to a geo_key through their own ZIP prefix. A missing) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 206.06999999999994 Td (match receives key -1. Both keys reference dim_geolocation directly from the fact.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (08   /   14) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 5559 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     09) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (WORKFLOW AND RECOVERY) Tj ET
+BT /B 26 Tf 0.063 0.157 0.247 rg 44 720 Td (Publish after three quality gates) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (The entry point is hop_pipelines/00_ecommerce_etl.hwf. Its SQL actions manage the) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (release. Its 14 pipelines perform the data movement.) Tj ET
+0.910 0.961 0.953 rg 45 594.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 54 622.96 Td (01   Initialize) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 54 606.96 Td (Reserve the run slot) Tj ET
+0.000 0.467 0.435 RG 1.5 w 194 617.96 m 223 617.96 l S
+0.000 0.467 0.435 RG 1.5 w 218 617.96 m 213 621.96 l S
+0.000 0.467 0.435 RG 1.5 w 218 617.96 m 213 613.96 l S
+0.910 0.961 0.953 rg 223 594.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 232 622.96 Td (02   Clean) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 232 606.96 Td (Load 8 tables) Tj ET
+0.000 0.467 0.435 RG 1.5 w 372 617.96 m 401 617.96 l S
+0.000 0.467 0.435 RG 1.5 w 396 617.96 m 391 621.96 l S
+0.000 0.467 0.435 RG 1.5 w 396 617.96 m 391 613.96 l S
+0.843 0.918 0.973 rg 401 594.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 410 622.96 Td (03   Gate 1) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 410 606.96 Td (Check cleaned data) Tj ET
+0.000 0.467 0.435 RG 1.5 w 476 594.96 m 476 575.96 l S
+0.000 0.467 0.435 RG 1.5 w 476 579.96 m 472 584.96 l S
+0.000 0.467 0.435 RG 1.5 w 476 579.96 m 480 584.96 l S
+0.910 0.961 0.953 rg 401 530.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 410 558.96 Td (04   Load) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 410 542.96 Td (Build 5 dimensions + fact) Tj ET
+0.000 0.467 0.435 RG 1.5 w 401 553.96 m 372 553.96 l S
+0.000 0.467 0.435 RG 1.5 w 377 553.96 m 382 557.96 l S
+0.000 0.467 0.435 RG 1.5 w 377 553.96 m 382 549.96 l S
+0.843 0.918 0.973 rg 223 530.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 232 558.96 Td (05   Gate 2) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 232 542.96 Td (Verify warehouse) Tj ET
+0.000 0.467 0.435 RG 1.5 w 223 553.96 m 194 553.96 l S
+0.000 0.467 0.435 RG 1.5 w 199 553.96 m 204 557.96 l S
+0.000 0.467 0.435 RG 1.5 w 199 553.96 m 204 549.96 l S
+0.910 0.961 0.953 rg 45 530.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 54 558.96 Td (06   Optimize) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 54 542.96 Td (Indexes and statistics) Tj ET
+0.000 0.467 0.435 RG 1.5 w 120 530.96 m 120 511.96 l S
+0.000 0.467 0.435 RG 1.5 w 120 515.96 m 116 520.96 l S
+0.000 0.467 0.435 RG 1.5 w 120 515.96 m 124 520.96 l S
+0.910 0.961 0.953 rg 45 466.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 54 494.96 Td (07   Report) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 54 478.96 Td (Create 6 views) Tj ET
+0.000 0.467 0.435 RG 1.5 w 194 489.96 m 223 489.96 l S
+0.000 0.467 0.435 RG 1.5 w 218 489.96 m 213 493.96 l S
+0.000 0.467 0.435 RG 1.5 w 218 489.96 m 213 485.96 l S
+0.843 0.918 0.973 rg 223 466.96 149 45 re f
+BT /B 10.5 Tf 0.063 0.157 0.247 rg 232 494.96 Td (08   Gate 3) Tj ET
+BT /R 9.4 Tf 0.278 0.388 0.478 rg 232 478.96 Td (Reconcile monthly KPIs) Tj ET
+0.000 0.467 0.435 RG 1.5 w 372 489.96 m 401 489.96 l S
+0.000 0.467 0.435 RG 1.5 w 396 489.96 m 391 493.96 l S
+0.000 0.467 0.435 RG 1.5 w 396 489.96 m 391 485.96 l S
+0.063 0.157 0.247 rg 401 466.96 149 45 re f
+BT /B 10.5 Tf 1.000 1.000 1.000 rg 410 494.96 Td (09   Publish) Tj ET
+BT /R 9.4 Tf 0.420 0.894 0.796 rg 410 478.96 Td (Promote in one transaction) Tj ET
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 432.96 Td (Publication sequence) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 409.96 Td (At startup a unique index limits the run log to one RUNNING entry. The workflow clears) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 393.16999999999996 Td (candidate objects, creates empty tables and runs the eight cleaning pipelines. After the first) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 376.37999999999994 Td (gate, Hop loads geolocation, customers, products, sellers, dates and finally the item fact.) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 348.5899999999999 Td (The warehouse gate checks keys, counts and amounts. PostgreSQL then builds indexes and) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 331.7999999999999 Td (refreshes planner statistics. The final gate checks reporting views. One transaction promotes) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 315.0099999999999 Td (all three candidate schemas, moves the current release to *_previous and records SUCCESS.) Tj ET
+0.910 0.961 0.953 rg 45 205.2199999999999 505 88 re f
+0.000 0.467 0.435 rg 45 205.2199999999999 3 88 re f
+BT /B 11.5 Tf 0.000 0.467 0.435 rg 59 273.2199999999999 Td (When execution stops) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 254.2199999999999 Td (A handled failure before publication routes to failure logging and abort. A hard interruption) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 239.2199999999999 Td (may leave a RUNNING record. Confirm the writer has stopped before resolving that specific) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 224.2199999999999 Td (run. Keep an independent backup because the next release rotates the previous copy.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (09   /   14) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 4280 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     10) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (BUSINESS INTELLIGENCE) Tj ET
+BT /B 26 Tf 0.063 0.157 0.247 rg 44 720 Td (Six views for three report pages) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (The Power BI report is organized around Olist Sales Overview, Geography and Loyalty) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (System. The SQL views define the units and filters that report measures should respect.) Tj ET
+0.063 0.157 0.247 rg 45 617.96 505 28 re f
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 53 628.96 Td (View in analytics) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 265.1 628.96 Td (Reporting contract) Tj ET
+0.945 0.961 0.973 rg 45 575.96 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 600.96 Td (vw_sales_obt) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 265.1 600.96 Td (One row per item. Includes customer and seller) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 265.1 586.96 Td (geography, item price, freight and item GMV.) Tj ET
+1.000 1.000 1.000 rg 45 533.96 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 558.96 Td (vw_monthly_kpis) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 265.1 558.96 Td (One row per purchase month. Counts orders and items) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 265.1 544.96 Td (separately and weights each reviewed order once.) Tj ET
+0.945 0.961 0.973 rg 45 491.96000000000004 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 516.96 Td (vw_category_performance) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 265.1 516.96 Td (Groups product revenue and unit volume by English) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 265.1 502.96 Td (category. Revenue share uses total product revenue.) Tj ET
+1.000 1.000 1.000 rg 45 449.96 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 474.96 Td (vw_seller_performance) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 265.1 474.96 Td (Summarizes orders, items, products and product revenue) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 265.1 460.96 Td (by seller. Seller tiers reflect revenue bands.) Tj ET
+0.945 0.961 0.973 rg 45 407.96 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 432.96 Td (vw_customer_retention) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 265.1 432.96 Td (Groups by customer_unique_id. More than one eligible) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 265.1 418.96 Td (order identifies a repeat customer.) Tj ET
+1.000 1.000 1.000 rg 45 365.96 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 390.96 Td (vw_order_logistics_payments) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 265.1 390.96 Td (One row per order, with aggregated payments, primary) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 265.1 376.96 Td (payment type and delivery status.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 365.96 m 550 365.96 l S
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 334.96 Td (Reading the dashboard) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 311.96000000000004 Td (For sales, separate product revenue from freight. For geography, distinguish buyer demand) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 295.1700000000001 Td (from seller origin and show unknown locations separately. For loyalty, aggregate people and) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 278.3800000000001 Td (spending by repeat-purchase segment. Seller revenue tiers describe sellers only.) Tj ET
+0.910 0.961 0.953 rg 45 168.59000000000015 505 88 re f
+0.000 0.467 0.435 rg 45 168.59000000000015 3 88 re f
+BT /B 11.5 Tf 0.000 0.467 0.435 rg 59 236.59000000000015 Td (Rating example) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 217.59000000000015 Td (In January 2018, eligible orders average 4.07 when each reviewed order counts once. An) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 202.59000000000015 Td (item-weighted average is 3.96. Monthly reporting uses 4.07 because the customer reviewed) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 187.59000000000015 Td (the order.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (10   /   14) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 4733 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     11) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (FINANCIAL RECONCILIATION) Tj ET
+BT /B 26 Tf 0.063 0.157 0.247 rg 44 720 Td (From merchandise value to payments) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (The all-item baseline uses every order item, regardless of status. The sum of recorded) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (payments differs because payment and item records cover different sets of orders and) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 655.96 Td (amounts.) Tj ET
+0.000 0.467 0.435 RG 2 w 45 622.4399999999999 m 202 622.4399999999999 l S
+BT /B 23 Tf 0.063 0.157 0.247 rg 45 593.4399999999999 Td (13.59M) Tj ET
+BT /R 10 Tf 0.278 0.388 0.478 rg 45 576.4399999999999 Td (Product price) Tj ET
+0.000 0.467 0.435 RG 2 w 217 622.4399999999999 m 374 622.4399999999999 l S
+BT /B 23 Tf 0.063 0.157 0.247 rg 217 593.4399999999999 Td (2.25M) Tj ET
+BT /R 10 Tf 0.278 0.388 0.478 rg 217 576.4399999999999 Td (Freight) Tj ET
+0.000 0.467 0.435 RG 2 w 389 622.4399999999999 m 546 622.4399999999999 l S
+BT /B 23 Tf 0.063 0.157 0.247 rg 389 593.4399999999999 Td (16.01M) Tj ET
+BT /R 10 Tf 0.278 0.388 0.478 rg 389 576.4399999999999 Td (Payments) Tj ET
+0.063 0.157 0.247 rg 45 524.4399999999999 505 28 re f
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 53 535.4399999999999 Td (Reconciliation component) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 406.5 535.4399999999999 Td (Amount \(BRL\)) Tj ET
+0.945 0.961 0.973 rg 45 496.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 507.43999999999994 Td (Item prices) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 406.5 507.43999999999994 Td (13,591,643.70) Tj ET
+1.000 1.000 1.000 rg 45 468.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 479.43999999999994 Td (Freight charged) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 406.5 479.43999999999994 Td (2,251,909.54) Tj ET
+0.945 0.961 0.973 rg 45 440.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 451.43999999999994 Td (Gross merchandise value including freight) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 406.5 451.43999999999994 Td (15,843,553.24) Tj ET
+1.000 1.000 1.000 rg 45 412.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 423.43999999999994 Td (Add payments on 775 orders with no item rows) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 406.5 423.43999999999994 Td (+162,591.95) Tj ET
+0.945 0.961 0.973 rg 45 384.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 395.43999999999994 Td (Add net difference on 576 orders with both records) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 406.5 395.43999999999994 Td (+2,870.39) Tj ET
+1.000 1.000 1.000 rg 45 356.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 367.43999999999994 Td (Deduct one delivered order with no payment record) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 406.5 367.43999999999994 Td (-143.46) Tj ET
+0.945 0.961 0.973 rg 45 328.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 339.43999999999994 Td (Recorded payments) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 406.5 339.43999999999994 Td (16,008,872.12) Tj ET
+0.812 0.871 0.894 RG 1 w 45 328.43999999999994 m 550 328.43999999999994 l S
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 297.43999999999994 Td (How to interpret the difference) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 274.43999999999994 Td (The net gap is BRL 165,318.88. Matching records by order explains the arithmetic. The source) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 257.65 Td (does not establish the business reason for each discrepancy. Keep the payment total separate) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 240.86 Td (from item GMV when reporting cash collected.) Tj ET
+0.910 0.961 0.953 rg 45 131.07000000000005 505 88 re f
+0.000 0.467 0.435 rg 45 131.07000000000005 3 88 re f
+BT /B 11.5 Tf 0.000 0.467 0.435 rg 59 199.07000000000005 Td (Average order value) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 180.07000000000005 Td (The monthly view divides eligible product revenue by distinct orders. It excludes freight,) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 165.07000000000005 Td (canceled orders and unavailable orders. An average calculated from the all-item GMV) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 150.07000000000005 Td (answers a different question.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (11   /   14) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 5551 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     12) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (VALIDATION EVIDENCE) Tj ET
+BT /B 26 Tf 0.063 0.157 0.247 rg 44 720 Td (50 checks on the published data) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (The recorded PostgreSQL validation run completed in 24.598 seconds. All blocking) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (checks passed. Six warnings matched the counts independently calculated from the raw) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 655.96 Td (files.) Tj ET
+0.000 0.467 0.435 RG 2 w 45 622.4399999999999 m 202 622.4399999999999 l S
+BT /B 23 Tf 0.063 0.157 0.247 rg 45 593.4399999999999 Td (44) Tj ET
+BT /R 10 Tf 0.278 0.388 0.478 rg 45 576.4399999999999 Td (Passed) Tj ET
+0.000 0.467 0.435 RG 2 w 217 622.4399999999999 m 374 622.4399999999999 l S
+BT /B 23 Tf 0.063 0.157 0.247 rg 217 593.4399999999999 Td (6) Tj ET
+BT /R 10 Tf 0.278 0.388 0.478 rg 217 576.4399999999999 Td (Warnings) Tj ET
+0.000 0.467 0.435 RG 2 w 389 622.4399999999999 m 546 622.4399999999999 l S
+BT /B 23 Tf 0.063 0.157 0.247 rg 389 593.4399999999999 Td (0) Tj ET
+BT /R 10 Tf 0.278 0.388 0.478 rg 389 576.4399999999999 Td (Failed) Tj ET
+0.063 0.157 0.247 rg 45 524.4399999999999 505 28 re f
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 53 535.4399999999999 Td (Test) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 123.7 535.4399999999999 Td (Condition) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 340.85 535.4399999999999 Td (Count) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 426.70000000000005 535.4399999999999 Td (Unit) Tj ET
+0.945 0.961 0.973 rg 45 496.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 507.43999999999994 Td (T004) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 123.7 507.43999999999994 Td (Carrier handoff before approval) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 340.85 507.43999999999994 Td (1,359) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 426.70000000000005 507.43999999999994 Td (Orders) Tj ET
+1.000 1.000 1.000 rg 45 468.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 479.43999999999994 Td (T005) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 123.7 479.43999999999994 Td (Carrier handoff before purchase) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 340.85 479.43999999999994 Td (166) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 426.70000000000005 479.43999999999994 Td (Orders) Tj ET
+0.945 0.961 0.973 rg 45 440.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 451.43999999999994 Td (T007) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 123.7 451.43999999999994 Td (Delivery before carrier handoff) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 340.85 451.43999999999994 Td (23) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 426.70000000000005 451.43999999999994 Td (Orders) Tj ET
+1.000 1.000 1.000 rg 45 412.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 423.43999999999994 Td (T041) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 123.7 423.43999999999994 Td (No selected review) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 340.85 423.43999999999994 Td (942) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 426.70000000000005 423.43999999999994 Td (Order items) Tj ET
+0.945 0.961 0.973 rg 45 384.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 395.43999999999994 Td (T049) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 123.7 395.43999999999994 Td (Unknown customer geography) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 340.85 395.43999999999994 Td (302) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 426.70000000000005 395.43999999999994 Td (Order items) Tj ET
+1.000 1.000 1.000 rg 45 356.43999999999994 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 367.43999999999994 Td (T050) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 123.7 367.43999999999994 Td (Unknown seller geography) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 340.85 367.43999999999994 Td (253) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 426.70000000000005 367.43999999999994 Td (Order items) Tj ET
+0.812 0.871 0.894 RG 1 w 45 356.43999999999994 m 550 356.43999999999994 l S
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 325.43999999999994 Td (What the warnings mean) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 302.43999999999994 Td (The three chronology checks can overlap. Retain the source timestamps and investigate them) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 285.65 Td (before using elapsed times. The 942 unrated items belong to 749 orders. Missing location) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 268.86 Td (lookups involve 156 distinct customer ZIP prefixes and seven seller prefixes.) Tj ET
+0.910 0.961 0.953 rg 45 159.07000000000005 505 88 re f
+0.000 0.467 0.435 rg 45 159.07000000000005 3 88 re f
+BT /B 11.5 Tf 0.000 0.467 0.435 rg 59 227.07000000000005 Td (Reading the test output) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 208.07000000000005 Td (The result column gives the outcome. Severity describes what happens when a rule is) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 193.07000000000005 Td (violated. A rule with FAIL severity and zero violations passes. Review warnings even when) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 178.07000000000005 Td (publication succeeds.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (12   /   14) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [] /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 4520 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     13) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (OPERATIONS) Tj ET
+BT /B 26 Tf 0.063 0.157 0.247 rg 44 720 Td (Run and verify a release) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (Use the project root that contains project-config.json. The master workflow owns the full) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (load. Run it against an isolated instance for recovery drills.) Tj ET
+0.063 0.157 0.247 rg 45 617.96 505 28 re f
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 53 628.96 Td (Step) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 169.15 628.96 Td (Operator action) Tj ET
+0.945 0.961 0.973 rg 45 561.96 505 56 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 600.96 Td (01  Prepare) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 600.96 Td (Install Java 21, Apache Hop 2.19 and the PostgreSQL JDBC driver. Create) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 586.96 Td (ecommerce_analytics on PostgreSQL 16 or later. The recorded validation) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 572.96 Td (used PostgreSQL 18.) Tj ET
+1.000 1.000 1.000 rg 45 505.96000000000004 505 56 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 544.96 Td (02  Connect) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 544.96 Td (Define DB_PASSWORD locally before launching Hop. Verify) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 530.96 Td (PostgreSQL_Ecommerce at localhost port 5432 and test both local run) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 516.96 Td (configurations.) Tj ET
+0.945 0.961 0.973 rg 45 463.96 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 488.96 Td (03  Inspect) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 488.96 Td (Run sql/05_validation/PREFLIGHT.sql. Check the active run log, schema) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 474.96 Td (ownership, backup and space for candidate, current and previous releases.) Tj ET
+1.000 1.000 1.000 rg 45 421.96 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 446.96 Td (04  Execute) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 446.96 Td (Run hop_pipelines/00_ecommerce_etl.hwf. Follow the three validation actions) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 432.96 Td (through Complete ETL Run and Success.) Tj ET
+0.945 0.961 0.973 rg 45 379.96 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 404.96 Td (05  Validate) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 404.96 Td (Run sql/05_validation/RUN_ALL_TESTS.sql. After two comparable releases,) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 390.96 Td (use REGRESSION.sql to compare item rows excluding generated fact_id.) Tj ET
+1.000 1.000 1.000 rg 45 337.96 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 362.96 Td (06  Report) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 362.96 Td (Refresh a copy of Dashboard/Dashboard_Loyalty.pbix. Reconcile measures) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 169.15 348.96 Td (under identical filters and check both geography roles.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 337.96 m 550 337.96 l S
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 306.96000000000004 Td (Execution evidence) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 283.96000000000004 Td (On 21 December 2026 the second recorded workflow execution ran for 161.095 seconds and) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 267.1700000000001 Td (loaded 112,650 items. The earlier comparison found zero changed fact rows across the) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 250.3800000000001 Td (releases then available.) Tj ET
+0.910 0.961 0.953 rg 45 140.59000000000015 505 88 re f
+0.000 0.467 0.435 rg 45 140.59000000000015 3 88 re f
+BT /B 11.5 Tf 0.000 0.467 0.435 rg 59 208.59000000000015 Td (Acceptance scope) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 189.59000000000015 Td (A comparison after the second execution, a forced failure drill, overlapping starts and a) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 174.59000000000015 Td (Power BI Desktop refresh require separate evidence. Workflow success alone does not) Tj ET
+BT /R 10.8 Tf 0.137 0.247 0.333 rg 59 159.59000000000015 Td (establish these outcomes.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (13   /   14) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Annots [<< /Type /Annot /Subtype /Link /Rect [45 231.2199999999999 167 248.2199999999999] /Border [0 0 0] /A << /S /URI /URI (https://github.com/theAbdelkader/End-to-End-E-Commerce-Analytics-Automation-Platform-DEPI-Data-Engineering-Project) >> >> << /Type /Annot /Subtype /Link /Rect [177 231.2199999999999 299 248.2199999999999] /Border [0 0 0] /A << /S /URI /URI (https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) >> >> << /Type /Annot /Subtype /Link /Rect [309 231.2199999999999 431 248.2199999999999] /Border [0 0 0] /A << /S /URI /URI (https://learn.microsoft.com/power-bi/guidance/star-schema) >> >> << /Type /Annot /Subtype /Link /Rect [441 231.2199999999999 563 248.2199999999999] /Border [0 0 0] /A << /S /URI /URI (https://hop.apache.org/manual/next/installation-configuration.html) >> >>] /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 4022 >>
+stream
+1.000 1.000 1.000 rg 0 0 595 842 re f
+0.000 0.467 0.435 rg 0 836 595 6 re f
+BT /B 10 Tf 0.000 0.467 0.435 rg 45 802 Td (OLIST    /    DEPI) Tj ET
+BT /B 10 Tf 0.278 0.388 0.478 rg 355 802 Td (DATA ENGINEERING     /     14) Tj ET
+0.800 0.867 0.890 RG 1 w 45 789 m 550 789 l S
+BT /B 10.8 Tf 0.000 0.467 0.435 rg 45 757 Td (DESIGN CONTEXT) Tj ET
+BT /B 26 Tf 0.063 0.157 0.247 rg 44 720 Td (Engineering choices and references) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 691 Td (A retail reporting platform needs a reliable definition of each measure. The project uses) Tj ET
+BT /R 12 Tf 0.278 0.388 0.478 rg 45 673.48 Td (dimensional modeling to separate item sales from order payments and customer behavior.) Tj ET
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 635.96 Td (Design rationale) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 612.96 Td (A promotion platform can issue rewards, while this platform analyzes purchase history. The) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 596.17 Td (retention view lets an analyst compare one-time and repeat customers. A points ledger,) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 579.38 Td (configurable reward rules and scheduled report distribution are separate extensions.) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 551.5899999999999 Td (The star schema follows the dimensional principle of declaring the fact grain before assigning) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 534.8 Td (measures. Apache Hop makes load order visible. PostgreSQL enforces referential integrity,) Tj ET
+BT /R 11.5 Tf 0.137 0.247 0.333 rg 45 518.01 Td (and reporting views carry the definitions into Power BI.) Tj ET
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 486.2199999999999 Td (Reference material) Tj ET
+0.063 0.157 0.247 rg 45 441.2199999999999 505 28 re f
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 53 452.2199999999999 Td (Source) Tj ET
+BT /B 10.2 Tf 1.000 1.000 1.000 rg 179.25 452.2199999999999 Td (Use in the project) Tj ET
+0.945 0.961 0.973 rg 45 399.2199999999999 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 424.2199999999999 Td (Olist) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 179.25 424.2199999999999 Td (Brazilian E-Commerce Public Dataset by Olist, Kaggle. Historical Brazilian) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 179.25 410.2199999999999 Td (marketplace data, 2016-2018. CC BY-NC-SA 4.0.) Tj ET
+1.000 1.000 1.000 rg 45 357.2199999999999 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 382.2199999999999 Td (Kimball & Ross) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 179.25 382.2199999999999 Td (The Data Warehouse Toolkit, 3rd edition, Wiley, 2013. Fact grain and) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 179.25 368.2199999999999 Td (role-playing dimensions.) Tj ET
+0.945 0.961 0.973 rg 45 315.2199999999999 505 42 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 340.2199999999999 Td (Microsoft Learn) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 179.25 340.2199999999999 Td (Understand star schema and the importance for Power BI. Dimension) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 179.25 326.2199999999999 Td (relationships and report filtering.) Tj ET
+1.000 1.000 1.000 rg 45 287.2199999999999 505 28 re f
+BT /B 10.2 Tf 0.063 0.157 0.247 rg 53 298.2199999999999 Td (Apache Hop) Tj ET
+BT /R 10.2 Tf 0.137 0.247 0.333 rg 179.25 298.2199999999999 Td (Installation and configuration manual. Project setup and local execution.) Tj ET
+0.812 0.871 0.894 RG 1 w 45 287.2199999999999 m 550 287.2199999999999 l S
+BT /B 15 Tf 0.063 0.157 0.247 rg 45 256.2199999999999 Td (Project resources) Tj ET
+BT /B 10.5 Tf 0.000 0.467 0.435 rg 45 233.2199999999999 Td (Source repository) Tj ET
+BT /B 10.5 Tf 0.000 0.467 0.435 rg 177 233.2199999999999 Td (Olist data) Tj ET
+BT /B 10.5 Tf 0.000 0.467 0.435 rg 309 233.2199999999999 Td (Star schema) Tj ET
+BT /B 10.5 Tf 0.000 0.467 0.435 rg 441 233.2199999999999 Td (Hop manual) Tj ET
+0.812 0.871 0.894 RG 1 w 45 52 m 550 52 l S
+BT /B 9 Tf 0.278 0.388 0.478 rg 45 30 Td (E-COMMERCE ANALYTICS & AUTOMATION) Tj ET
+BT /B 9 Tf 0.000 0.467 0.435 rg 500 30 Td (14   /   14) Tj ET
+endstream
+endobj
+xref
+0 33
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000205 00000 n 
+0000000275 00000 n 
+0000000350 00000 n 
+0000000495 00000 n 
+0000002281 00000 n 
+0000002426 00000 n 
+0000007514 00000 n 
+0000007660 00000 n 
+0000012144 00000 n 
+0000012291 00000 n 
+0000017147 00000 n 
+0000017294 00000 n 
+0000022250 00000 n 
+0000022397 00000 n 
+0000027888 00000 n 
+0000028035 00000 n 
+0000032657 00000 n 
+0000032804 00000 n 
+0000038063 00000 n 
+0000038210 00000 n 
+0000043822 00000 n 
+0000043969 00000 n 
+0000048302 00000 n 
+0000048449 00000 n 
+0000053235 00000 n 
+0000053382 00000 n 
+0000058986 00000 n 
+0000059133 00000 n 
+0000063706 00000 n 
+0000064655 00000 n 
+trailer
+<< /Size 33 /Root 1 0 R >>
+startxref
+68730
+%%EOF
