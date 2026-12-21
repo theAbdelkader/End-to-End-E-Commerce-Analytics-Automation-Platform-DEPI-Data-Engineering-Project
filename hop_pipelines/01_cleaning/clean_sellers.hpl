@@ -188,7 +188,7 @@ var seller_city = (seller_city == null) ? null :
     <type>TableOutput</type>
     <name>Load cleaned.sellers</name>
     <connection>PostgreSQL_Ecommerce</connection>
-    <schema>cleaned</schema>
+    <schema>cleaned_build</schema>
     <table>sellers</table>
     <commit>1000</commit>
     <truncate>N</truncate>
