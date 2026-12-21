@@ -28,7 +28,7 @@
     <type>TableInput</type>
     <name>Read dim_customers data</name>
     <sql>SELECT row_number() OVER (ORDER BY customer_id)::int AS customer_key, src.* FROM (SELECT * FROM (SELECT DISTINCT customer_id, customer_unique_id
-FROM cleaned.customers) AS src(customer_id,customer_unique_id)) src UNION ALL SELECT -1, 'UNKNOWN', 'UNKNOWN'</sql>
+FROM cleaned_build.customers) AS src(customer_id,customer_unique_id)) src UNION ALL SELECT -1, 'UNKNOWN', 'UNKNOWN'</sql>
     <limit>0</limit>
     <execute_each_row>N</execute_each_row>
     <variables_active>N</variables_active>
@@ -51,7 +51,7 @@ FROM cleaned.customers) AS src(customer_id,customer_unique_id)) src UNION ALL SE
     <type>TableOutput</type>
     <name>Load dim_customers</name>
     <connection>PostgreSQL_Ecommerce</connection>
-    <schema>warehouse</schema>
+    <schema>warehouse_build</schema>
     <table>dim_customers</table>
     <commit>1000</commit>
     <truncate>N</truncate>
