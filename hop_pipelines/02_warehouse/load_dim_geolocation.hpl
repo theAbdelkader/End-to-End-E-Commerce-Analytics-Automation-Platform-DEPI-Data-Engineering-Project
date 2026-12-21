@@ -27,7 +27,7 @@
   <transform>
     <type>TableInput</type>
     <name>Read dim_geolocation data</name>
-    <sql>SELECT row_number() OVER (ORDER BY zip_code_prefix)::int AS geo_key, zip_code_prefix, city, state FROM (SELECT DISTINCT ON (zip_code_prefix) zip_code_prefix::varchar AS zip_code_prefix, INITCAP(city) AS city, UPPER(state) AS state FROM cleaned.geolocation ORDER BY zip_code_prefix, INITCAP(city) NULLS LAST, UPPER(state) NULLS LAST) s UNION ALL SELECT -1,'UNKNOWN','Unknown','NA'</sql>
+    <sql>SELECT row_number() OVER (ORDER BY zip_code_prefix)::int AS geo_key, zip_code_prefix, city, state FROM (SELECT DISTINCT ON (zip_code_prefix) zip_code_prefix::varchar AS zip_code_prefix, INITCAP(city) AS city, UPPER(state) AS state FROM cleaned_build.geolocation ORDER BY zip_code_prefix, INITCAP(city) NULLS LAST, UPPER(state) NULLS LAST) s UNION ALL SELECT -1,'UNKNOWN','Unknown','NA'</sql>
     <limit>0</limit>
     <execute_each_row>N</execute_each_row>
     <variables_active>N</variables_active>
@@ -50,7 +50,7 @@
     <type>TableOutput</type>
     <name>Load dim_geolocation</name>
     <connection>PostgreSQL_Ecommerce</connection>
-    <schema>warehouse</schema>
+    <schema>warehouse_build</schema>
     <table>dim_geolocation</table>
     <commit>1000</commit>
     <truncate>N</truncate>
