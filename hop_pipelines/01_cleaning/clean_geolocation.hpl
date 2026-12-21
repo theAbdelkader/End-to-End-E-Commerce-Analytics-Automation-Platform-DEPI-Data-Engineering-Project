@@ -576,7 +576,7 @@
     <type>TableOutput</type>
     <name>Load cleaned.geolocation</name>
     <connection>PostgreSQL_Ecommerce</connection>
-    <schema>cleaned</schema>
+    <schema>cleaned_build</schema>
     <table>geolocation</table>
     <commit>1000</commit>
     <truncate>N</truncate>
