@@ -126,7 +126,7 @@
     <type>TableOutput</type>
     <name>Load cleaned.order_items</name>
     <connection>PostgreSQL_Ecommerce</connection>
-    <schema>cleaned</schema>
+    <schema>cleaned_build</schema>
     <table>order_items</table>
     <commit>1000</commit>
     <truncate>N</truncate>
@@ -164,11 +164,11 @@
   <order>
     <hop>
       <from>Read Order Items CSV</from>
-      <to>Clamp negative amounts</to>
+      <to>Validate item amounts</to>
       <enabled>Y</enabled>
     </hop>
     <hop>
-      <from>Clamp negative amounts</from>
+      <from>Validate item amounts</from>
       <to>Load cleaned.order_items</to>
       <enabled>Y</enabled>
     </hop>
@@ -178,12 +178,12 @@
   <transform_error_handling />
   <transform>
     <type>ScriptValueMod</type>
-    <name>Clamp negative amounts</name>
+    <name>Validate item amounts</name>
     <jsScripts>
       <jsScript>
         <jsScript_type>0</jsScript_type>
         <jsScript_name>Script 1</jsScript_name>
-        <jsScript_script>var price = Math.max(Number(price),0); var freight_value = Math.max(Number(freight_value),0);</jsScript_script>
+        <jsScript_script>if (price == null || String(price).trim() == "" || !isFinite(Number(price)) || Number(price) &lt; 0) throw new Error("Invalid price"); var price = Number(price); if (freight_value == null || String(freight_value).trim() == "" || !isFinite(Number(freight_value)) || Number(freight_value) &lt; 0) throw new Error("Invalid freight_value"); var freight_value = Number(freight_value);</jsScript_script>
       </jsScript>
     </jsScripts>
     <fields>
