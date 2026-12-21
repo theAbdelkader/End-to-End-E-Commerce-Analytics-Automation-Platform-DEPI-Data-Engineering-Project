@@ -12,7 +12,16 @@ An end-to-end data engineering and business intelligence platform developed as p
 
 ## 🏗️ Architecture
 
-![System Architecture](diagrams/System_Architecture.png)
+```mermaid
+flowchart TD
+ A["Olist · 9 CSV files"] --> B["Apache Hop · 8 cleaning pipelines"]
+ B --> C["PostgreSQL 16+ · cleaned_build"]
+ C --> D["Hop · 5 dimensions and 1 fact"]
+ D --> E["warehouse_build"]
+ E --> F["analytics_build · 6 views"]
+ F --> G["Validate and publish in ecommerce_analytics"]
+ G --> H["Power BI · separate refresh"]
+```
 
 The platform uses direct raw-to-cleaned processing without a persistent raw staging schema. Apache Hop orchestrates transformations and data loading; SQL supports schema definition, analytical queries, indexes, validation and operational logging.
 
@@ -36,7 +45,18 @@ flowchart LR
 
 ### Master ETL Workflow
 
-![Master ETL Workflow](diagrams/Master_ETL_Workflow.png)
+```mermaid
+flowchart TD
+ A["Acquire single run slot"] --> B["Clear candidate objects and create tables"]
+ B --> C["Clean data"] --> D{"Cleaned gate"}
+ D -->|Pass| E["Load dimensions and fact"] --> F{"Warehouse gate"}
+ F -->|Pass| G["Index, analyze and create views"] --> H{"Analytics gate"}
+ H -->|Pass| I["Publish and log success in one transaction"]
+ D -->|Fail| J["Log failure and abort"]
+ F -->|Fail| J
+ H -->|Fail| J
+ I -->|SQL failure| J
+```
 
 | Phase | Responsibility | Technology |
 |---|---|---|
@@ -51,13 +71,59 @@ The master workflow coordinates a full reload. Data population is performed thro
 
 ### Data Cleaning & Warehouse Loading
 
-![Data Cleaning and Warehouse Loading](diagrams/Data_Cleaning_Warehouse_Loading.png)
+```mermaid
+flowchart TD
+ A["Geolocation → Customers → Sellers"] --> B["Products + product_category_name_translation.csv"]
+ B --> C["Orders → Items → Payments → Reviews"]
+ C --> D{"Cleaned gate"}
+ D -->|Pass| E["Geolocation → Customers → Products"]
+ E --> F["Sellers → Date → Order items fact"]
+ F --> G{"Warehouse gate"}
+```
 
 The ETL implementation contains eight cleaning pipelines and six warehouse loading pipelines.
 
 ## ⭐ Data Warehouse Design
 
-![Star Schema](diagrams/Star_Schema.png)
+```mermaid
+erDiagram
+ dim_customers ||--o{ fact_order_items : customer_key
+ dim_sellers ||--o{ fact_order_items : seller_key
+ dim_products ||--o{ fact_order_items : product_key
+ dim_date ||--o{ fact_order_items : purchase_date_key
+ dim_geolocation ||--o{ fact_order_items : customer_geo_key
+ dim_geolocation ||--o{ fact_order_items : seller_geo_key
+ dim_customers {
+ int customer_key PK
+ varchar customer_id UK
+ varchar customer_unique_id
+ }
+ dim_sellers {
+ int seller_key PK
+ varchar seller_id UK
+ }
+ dim_geolocation {
+ int geo_key PK
+ varchar zip_code_prefix UK
+ varchar city
+ varchar state
+ }
+ fact_order_items {
+ bigint fact_id PK
+ int purchase_date_key PK,FK
+ varchar order_id
+ int order_item_id
+ int customer_key FK
+ int product_key FK
+ int seller_key FK
+ int customer_geo_key FK
+ int seller_geo_key FK
+ varchar order_status
+ numeric price
+ numeric freight_value
+ int review_score
+ }
+```
 
 The dimensional model uses an order-item grain: one fact record per unique combination of `order_id` and `order_item_id`.
 
@@ -89,7 +155,7 @@ erDiagram
 
 ## 🛡️ Data Quality & Validation
 
-Runtime validation on the local PostgreSQL environment produced the following results after ETL execution:
+Historical validation before the release changes. The current suite has 50 checks and needs a fresh run.
 
 | Total tests | Passed | Warnings | Failed |
 |---:|---:|---:|---:|
@@ -105,7 +171,7 @@ The three non-blocking warnings were:
 | Unknown customer geography | 302 |
 | Unknown seller geography | 253 |
 
-These warnings remain visible for investigation rather than being silently discarded. Their precise source-level causes require reconciliation with the original CSV files.
+These warnings remain visible for investigation rather than being silently discarded. Independent CSV reconciliation found 749 item-bearing orders without reviews and 156 customer and 7 seller ZIP prefixes missing from the location data.
 
 ### Financial Reconciliation
 
@@ -166,11 +232,7 @@ The intended loyalty visualization replaces individual customer identifiers with
 ├── metadata/
 ├── Dashboard/
 │   └── Dashboard_Loyalty.pbix
-├── diagrams/
-│   ├── System_Architecture.png
-│   ├── Star_Schema.png
-│   ├── Master_ETL_Workflow.png
-│   └── Data_Cleaning_Warehouse_Loading.png
+├── diagrams/  (historical artwork only, use the embedded diagrams above)
 ├── docs/
 ├── project-config.json
 ├── The_Parcel_Journey_3D.html
@@ -199,13 +261,13 @@ Register the repository root as a Hop project using `project-config.json`. Test 
 | Username | `postgres` |
 | Password | Your local PostgreSQL password |
 
-Keep credentials out of version control. If the connection uses `${DB_PASSWORD}`, configure that variable locally before starting Hop.
+Keep credentials out of version control. Set `DB_PASSWORD` locally before starting Hop. Verify both inherited local run configurations.
 
 ### 4. Execute the master workflow
 
 Open `hop_pipelines/00_ecommerce_etl.hwf` and execute it using the `local` run configuration.
 
-> **Warning:** The full reload drops and rebuilds the cleaned, warehouse and analytics schemas. A failed reload does not preserve previously published data. Use a dedicated disposable database, back up important data, and run only one workflow at a time.
+> Run only the master workflow. Reserve the *_build and *_previous schemas for this project. Read [the release guide](RELEASE.md) before running. Use a separate PostgreSQL instance with database ecommerce_analytics for drills.
 
 ### 5. Validate the results
 
